@@ -6,7 +6,7 @@ namespace Delta.Conformance;
 
 internal static class GeneratedShaderContractCases
 {
-    internal const int Count = 2343;
+    internal const int Count = 2349;
 
     internal static readonly string[] Identities =
     [
@@ -2353,6 +2353,12 @@ internal static class GeneratedShaderContractCases
         "maths.truncate(half):half",
         "maths.isNaN(half):bool",
         "maths.isInfinity(half):bool",
+        "double2.Atan2(double,double2):double2",
+        "double3.Atan2(double,double3):double3",
+        "double4.Atan2(double,double4):double4",
+        "maths.atan2(double,double2):double2",
+        "maths.atan2(double,double3):double3",
+        "maths.atan2(double,double4):double4",
     ];
 
     internal static void RunAll(ContractCaseRunner runner)
@@ -4700,6 +4706,12 @@ internal static class GeneratedShaderContractCases
         Case2340(runner);
         Case2341(runner);
         Case2342(runner);
+        Case2343(runner);
+        Case2344(runner);
+        Case2345(runner);
+        Case2346(runner);
+        Case2347(runner);
+        Case2348(runner);
     }
 
     private static void Case0000(ContractCaseRunner runner)
@@ -16415,6 +16427,36 @@ internal static class GeneratedShaderContractCases
     private static void Case2342(ContractCaseRunner runner)
     {
         runner.Run("maths.isInfinity(half):bool");
+    }
+
+    private static void Case2343(ContractCaseRunner runner)
+    {
+        runner.Run("double2.Atan2(double,double2):double2");
+    }
+
+    private static void Case2344(ContractCaseRunner runner)
+    {
+        runner.Run("double3.Atan2(double,double3):double3");
+    }
+
+    private static void Case2345(ContractCaseRunner runner)
+    {
+        runner.Run("double4.Atan2(double,double4):double4");
+    }
+
+    private static void Case2346(ContractCaseRunner runner)
+    {
+        runner.Run("maths.atan2(double,double2):double2");
+    }
+
+    private static void Case2347(ContractCaseRunner runner)
+    {
+        runner.Run("maths.atan2(double,double3):double3");
+    }
+
+    private static void Case2348(ContractCaseRunner runner)
+    {
+        runner.Run("maths.atan2(double,double4):double4");
     }
 
 }

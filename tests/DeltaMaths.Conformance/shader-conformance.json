@@ -5,11 +5,11 @@
   "manifestSchemaVersion": "1.1.0",
   "shaderContract": "src/DeltaMaths/Vectors/shader-contract.json",
   "coverage": {
-    "manifestFunctionCount": 3808,
-    "supportedCount": 2343,
-    "caseCount": 2343,
+    "manifestFunctionCount": 3811,
+    "supportedCount": 2349,
+    "caseCount": 2349,
     "excludedCount": 0,
-    "unsupportedManifestCount": 1465
+    "unsupportedManifestCount": 1462
   },
   "cases": [
     {
@@ -866,7 +866,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -918,7 +918,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -970,7 +970,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1022,7 +1022,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1074,7 +1074,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1117,6 +1117,66 @@
       }
     },
     {
+      "id": "double2.Atan2(double,double2):double2::nominal-0",
+      "operation": {
+        "identity": "double2.Atan2(double,double2):double2",
+        "ownerTypeName": "double2",
+        "methodName": "Atan2",
+        "parameterTypeNames": [
+          "double",
+          "double2"
+        ],
+        "returnTypeName": "double2",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double2",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double2",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "double2.Atan2(double2,double):double2::nominal-0",
       "operation": {
         "identity": "double2.Atan2(double2,double):double2",
@@ -1127,7 +1187,7 @@
           "double"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1187,7 +1247,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1248,7 +1308,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1492,7 +1552,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1544,7 +1604,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1596,7 +1656,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1828,7 +1888,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -1880,7 +1940,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -2764,7 +2824,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -2816,7 +2876,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -3347,7 +3407,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -3408,7 +3468,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -3818,7 +3878,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -3870,7 +3930,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -4236,7 +4296,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -4288,7 +4348,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9186,7 +9246,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9242,7 +9302,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9298,7 +9358,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9354,7 +9414,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9410,7 +9470,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9457,6 +9517,70 @@
       }
     },
     {
+      "id": "double3.Atan2(double,double3):double3::nominal-0",
+      "operation": {
+        "identity": "double3.Atan2(double,double3):double3",
+        "ownerTypeName": "double3",
+        "methodName": "Atan2",
+        "parameterTypeNames": [
+          "double",
+          "double3"
+        ],
+        "returnTypeName": "double3",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double3",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000",
+            "00000000",
+            "3ff40000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double3",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538",
+          "d5f90ce1",
+          "3fe14b1d"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "double3.Atan2(double3,double):double3::nominal-0",
       "operation": {
         "identity": "double3.Atan2(double3,double):double3",
@@ -9467,7 +9591,7 @@
           "double"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9531,7 +9655,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9598,7 +9722,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9862,7 +9986,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -9918,7 +10042,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -10042,7 +10166,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -10291,7 +10415,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -10347,7 +10471,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -11305,7 +11429,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -11361,7 +11485,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -11935,7 +12059,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -12002,7 +12126,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -12447,7 +12571,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -12503,7 +12627,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -12899,7 +13023,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -12955,7 +13079,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18553,7 +18677,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18613,7 +18737,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18673,7 +18797,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18733,7 +18857,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18793,7 +18917,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18844,6 +18968,74 @@
       }
     },
     {
+      "id": "double4.Atan2(double,double4):double4::nominal-0",
+      "operation": {
+        "identity": "double4.Atan2(double,double4):double4",
+        "ownerTypeName": "double4",
+        "methodName": "Atan2",
+        "parameterTypeNames": [
+          "double",
+          "double4"
+        ],
+        "returnTypeName": "double4",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double4",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000",
+            "00000000",
+            "3ff40000",
+            "00000000",
+            "40000000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double4",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538",
+          "d5f90ce1",
+          "3fe14b1d",
+          "41e4def1",
+          "3fd6f619"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "double4.Atan2(double4,double):double4::nominal-0",
       "operation": {
         "identity": "double4.Atan2(double4,double):double4",
@@ -18854,7 +19046,7 @@
           "double"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18922,7 +19114,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -18995,7 +19187,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -19279,7 +19471,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -19339,7 +19531,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -19399,7 +19591,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -19665,7 +19857,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -19725,7 +19917,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -20757,7 +20949,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -20817,7 +21009,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -21434,7 +21626,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -21507,7 +21699,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -21987,7 +22179,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -22047,7 +22239,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -22473,7 +22665,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -22533,7 +22725,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -86928,7 +87120,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -86980,7 +87172,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87032,7 +87224,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87084,7 +87276,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87136,7 +87328,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87179,6 +87371,66 @@
       }
     },
     {
+      "id": "maths.atan2(double,double2):double2::nominal-0",
+      "operation": {
+        "identity": "maths.atan2(double,double2):double2",
+        "ownerTypeName": "maths",
+        "methodName": "atan2",
+        "parameterTypeNames": [
+          "double",
+          "double2"
+        ],
+        "returnTypeName": "double2",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double2",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double2",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "maths.atan2(double2,double):double2::nominal-0",
       "operation": {
         "identity": "maths.atan2(double2,double):double2",
@@ -87189,7 +87441,7 @@
           "double"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87249,7 +87501,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87310,7 +87562,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87554,7 +87806,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87606,7 +87858,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87658,7 +87910,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87890,7 +88142,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -87942,7 +88194,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -88826,7 +89078,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -88878,7 +89130,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -89409,7 +89661,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -89470,7 +89722,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -89880,7 +90132,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -89932,7 +90184,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -90298,7 +90550,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -90350,7 +90602,7 @@
           "double2"
         ],
         "returnTypeName": "double2",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91302,7 +91554,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91358,7 +91610,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91414,7 +91666,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91470,7 +91722,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91526,7 +91778,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91573,6 +91825,70 @@
       }
     },
     {
+      "id": "maths.atan2(double,double3):double3::nominal-0",
+      "operation": {
+        "identity": "maths.atan2(double,double3):double3",
+        "ownerTypeName": "maths",
+        "methodName": "atan2",
+        "parameterTypeNames": [
+          "double",
+          "double3"
+        ],
+        "returnTypeName": "double3",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double3",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000",
+            "00000000",
+            "3ff40000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double3",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538",
+          "d5f90ce1",
+          "3fe14b1d"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "maths.atan2(double3,double):double3::nominal-0",
       "operation": {
         "identity": "maths.atan2(double3,double):double3",
@@ -91583,7 +91899,7 @@
           "double"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91647,7 +91963,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91714,7 +92030,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -91978,7 +92294,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -92034,7 +92350,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -92158,7 +92474,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -92407,7 +92723,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -92463,7 +92779,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -93421,7 +93737,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -93477,7 +93793,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -94051,7 +94367,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -94118,7 +94434,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -94563,7 +94879,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -94619,7 +94935,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -95015,7 +95331,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -95071,7 +95387,7 @@
           "double3"
         ],
         "returnTypeName": "double3",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96179,7 +96495,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96239,7 +96555,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96299,7 +96615,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96359,7 +96675,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96419,7 +96735,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96470,6 +96786,74 @@
       }
     },
     {
+      "id": "maths.atan2(double,double4):double4::nominal-0",
+      "operation": {
+        "identity": "maths.atan2(double,double4):double4",
+        "ownerTypeName": "maths",
+        "methodName": "atan2",
+        "parameterTypeNames": [
+          "double",
+          "double4"
+        ],
+        "returnTypeName": "double4",
+        "mapping": "Helper"
+      },
+      "inputs": [
+        {
+          "type": "double",
+          "words": [
+            "00000000",
+            "3fe80000"
+          ]
+        },
+        {
+          "type": "double4",
+          "words": [
+            "00000000",
+            "3fe80000",
+            "00000000",
+            "bfe00000",
+            "00000000",
+            "3ff40000",
+            "00000000",
+            "40000000"
+          ]
+        }
+      ],
+      "expected": {
+        "type": "double4",
+        "words": [
+          "54442d18",
+          "3fe921fb",
+          "5fa3af71",
+          "40014538",
+          "d5f90ce1",
+          "3fe14b1d",
+          "41e4def1",
+          "3fd6f619"
+        ]
+      },
+      "comparison": {
+        "name": "FloatTranscendental",
+        "absoluteTolerance": 0.00048828125,
+        "relativeTolerance": 2E-05,
+        "maxUlps": 8
+      },
+      "requiredCapabilities": [
+        "float64"
+      ],
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "disposition": {
+        "cpu": "ready",
+        "shader": "pending",
+        "render": "pending"
+      }
+    },
+    {
       "id": "maths.atan2(double4,double):double4::nominal-0",
       "operation": {
         "identity": "maths.atan2(double4,double):double4",
@@ -96480,7 +96864,7 @@
           "double"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96548,7 +96932,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96621,7 +97005,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96905,7 +97289,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -96965,7 +97349,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -97025,7 +97409,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -97291,7 +97675,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -97351,7 +97735,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -98383,7 +98767,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -98443,7 +98827,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -99060,7 +99444,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -99133,7 +99517,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -99613,7 +99997,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -99673,7 +100057,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -100099,7 +100483,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -100159,7 +100543,7 @@
           "double4"
         ],
         "returnTypeName": "double4",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -135966,7 +136350,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -136684,7 +137068,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -136778,7 +137162,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -136880,7 +137264,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -136981,7 +137365,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -137075,7 +137459,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -137169,7 +137553,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -139830,7 +140214,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -139926,7 +140310,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -139974,7 +140358,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140535,7 +140919,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140583,7 +140967,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140631,7 +141015,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140679,7 +141063,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140727,7 +141111,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140775,7 +141159,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140823,7 +141207,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140872,7 +141256,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140927,7 +141311,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
@@ -140975,7 +141359,7 @@
           "double"
         ],
         "returnTypeName": "double",
-        "mapping": "Builtin"
+        "mapping": "Helper"
       },
       "inputs": [
         {
