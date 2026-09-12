@@ -551,9 +551,9 @@ namespace Delta.Tests
             AssertFunction(functions, "maths", "unpackDouble2x32", "unpackDouble2x32", "Builtin", "double");
             AssertShaderSignature(functions, "maths", "unpackDouble2x32", ["double"], "uvec2", "double");
 
-            AssertFunction(functions, "maths", "sin", "sin", "Builtin", "double");
+            AssertFunction(functions, "maths", "sin", "delta_d_sin", "Helper", "double");
             AssertFunction(functions, "maths", "sqrt", "sqrt", "Builtin", "double");
-            AssertFunction(functions, "maths", "atan2", "atan", "Builtin", "double", "double");
+            AssertFunction(functions, "maths", "atan2", "delta_d_atan2", "Helper", "double", "double");
             AssertFunction(functions, "maths", "round", "roundEven", "Builtin", "double");
             AssertFunction(functions, "maths", "mod", "mod", "Builtin", "double", "double");
             AssertShaderSignature(functions, "maths", "sin", ["double"], "double", "double");
@@ -579,9 +579,12 @@ namespace Delta.Tests
 
             foreach (var vectorName in new[] { "double2", "double3", "double4" })
             {
-                AssertFunction(functions, vectorName, "Sin", "sin", "Builtin", vectorName);
+                AssertFunction(functions, vectorName, "Sin", "delta_d_sin", "Helper", vectorName);
+                AssertFunction(functions, vectorName, "Atan2", "delta_d_atan2", "Helper", vectorName, vectorName);
+                AssertFunction(functions, vectorName, "Atan2", "delta_d_atan2", "Helper", vectorName, "double");
+                AssertFunction(functions, vectorName, "Atan2", "delta_d_atan2", "Helper", "double", vectorName);
                 AssertFunction(functions, vectorName, "Normalize", "normalize", "Builtin", vectorName);
-                AssertFunction(functions, "maths", "sin", "sin", "Builtin", vectorName);
+                AssertFunction(functions, "maths", "sin", "delta_d_sin", "Helper", vectorName);
                 AssertFunction(functions, "maths", "select", "delta_select", "Helper",
                     vectorName, vectorName, "bool" + vectorName[^1]);
                 var glslVector = "dvec" + vectorName[^1];
