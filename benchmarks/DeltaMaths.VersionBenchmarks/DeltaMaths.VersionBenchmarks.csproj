@@ -10,6 +10,8 @@
     <Nullable>enable</Nullable>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <CandidateRoot Condition="'$(CandidateRoot)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../..'))</CandidateRoot>
+    <!-- Let IDE design-time builds resolve the benchmark graph without a comparison checkout. -->
+    <BaselineRoot Condition="'$(BaselineRoot)' == '' and '$(DesignTimeBuild)' == 'true'">$(CandidateRoot)</BaselineRoot>
     <BaselineMathsProject Condition="Exists('$(BaselineRoot)/src/DeltaMaths/DeltaMaths.csproj')">$(BaselineRoot)/src/DeltaMaths/DeltaMaths.csproj</BaselineMathsProject>
     <BaselineMathsProject Condition="'$(BaselineMathsProject)' == '' And Exists('$(BaselineRoot)/DeltaMaths.csproj')">$(BaselineRoot)/DeltaMaths.csproj</BaselineMathsProject>
     <CandidateMathsProject Condition="Exists('$(CandidateRoot)/src/DeltaMaths/DeltaMaths.csproj')">$(CandidateRoot)/src/DeltaMaths/DeltaMaths.csproj</CandidateMathsProject>

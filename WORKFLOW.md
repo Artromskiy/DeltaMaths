@@ -18,6 +18,24 @@ runner also accepts `--workload <DeltaMathsWorkload>`; its default is the first
 workload in each benchmark family. These options are removed before
 BenchmarkDotNet discovery, so they do not become BDN parameter attributes.
 
+The point/square benchmark accepts independent `--point-count` and
+`--square-count` values from 1 through 4096. It checks whether any random
+point lies inside each randomly generated axis-aligned square. It has two
+paths over the same deterministic workload: `Scalar` stores point coordinates,
+square coordinates and dimensions in separate arrays; `VecT` stores ordinary
+float components in private `float2VecT`/`float4VecT` values and uses
+`Vector<T>` operations where the runtime supports them. Setup verifies
+per-square result equality. If VecT SIMD is unavailable it falls back to its
+scalar algorithm.
+
+Run this benchmark on .NET 10 with:
+
+```bash
+dotnet run --project benchmarks/DeltaMaths.Benchmarks/DeltaMaths.Benchmarks.csproj \
+  -c Release -f net10.0 -- --point-count 512 --square-count 384 \
+  --filter '*PointSquareNeighborBenchmarks*' --iterationTime 250 \
+  --iterationCount 50 --warmupCount 8 --artifacts artifacts/benchmarks/PointSquare-Net10
+```
 
 ## Repository layout gate
 
