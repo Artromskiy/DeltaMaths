@@ -9,66 +9,79 @@ namespace Delta
     public partial struct double3x4
     {
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator +(double3x4 left, double3x4 right)
         {
             return new double3x4(left.c0 + right.c0, left.c1 + right.c1, left.c2 + right.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator -(double3x4 left, double3x4 right)
         {
             return new double3x4(left.c0 - right.c0, left.c1 - right.c1, left.c2 - right.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator -(double3x4 value)
         {
             return new double3x4(-value.c0, -value.c1, -value.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator *(double3x4 left, double right)
         {
             return new double3x4(left.c0 * right, left.c1 * right, left.c2 * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator *(double left, double3x4 right)
         {
             return new double3x4(left * right.c0, left * right.c1, left * right.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator /(double3x4 left, double right)
         {
             return new double3x4(left.c0 / right, left.c1 / right, left.c2 / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double4 operator *(double3x4 left, double3 right)
         {
             return new double4(left.c0.x * right.x + left.c1.x * right.y + left.c2.x * right.z, left.c0.y * right.x + left.c1.y * right.y + left.c2.y * right.z, left.c0.z * right.x + left.c1.z * right.y + left.c2.z * right.z, left.c0.w * right.x + left.c1.w * right.y + left.c2.w * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3 operator *(double4 left, double3x4 right)
         {
             return new double3(left.x * right.c0.x + left.y * right.c0.y + left.z * right.c0.z + left.w * right.c0.w, left.x * right.c1.x + left.y * right.c1.y + left.z * right.c1.z + left.w * right.c1.w, left.x * right.c2.x + left.y * right.c2.y + left.z * right.c2.z + left.w * right.c2.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static bool operator ==(double3x4 left, double3x4 right)
         {
             return left.c0 == right.c0 && left.c1 == right.c1 && left.c2 == right.c2;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static bool operator !=(double3x4 left, double3x4 right)
         {
             return !(left == right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2x4 operator *(double3x4 left, double2x3 right)
         {
             return new double2x4(left * right.c0, left * right.c1);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double3x4 operator *(double3x4 left, double3x3 right)
         {
             return new double3x4(left * right.c0, left * right.c1, left * right.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double4x4 operator *(double3x4 left, double4x3 right)
         {
             return new double4x4(left * right.c0, left * right.c1, left * right.c2, left * right.c3);

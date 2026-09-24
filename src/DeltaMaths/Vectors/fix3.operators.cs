@@ -19,76 +19,91 @@ namespace Delta
             return left.x != right.x || left.y != right.y || left.z != right.z;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator -(fix3 value)
         {
             return new(-value.x, -value.y, -value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator ++(fix3 value)
         {
             return new(++value.x, ++value.y, ++value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator --(fix3 value)
         {
             return new(--value.x, --value.y, --value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator +(fix3 left, fix3 right)
         {
             return new(left.x + right.x, left.y + right.y, left.z + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator -(fix3 left, fix3 right)
         {
             return new(left.x - right.x, left.y - right.y, left.z - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator *(fix3 left, fix3 right)
         {
             return new(left.x * right.x, left.y * right.y, left.z * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator /(fix3 left, fix3 right)
         {
             return new(left.x / right.x, left.y / right.y, left.z / right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator +(fix3 left, fix right)
         {
             return new(left.x + right, left.y + right, left.z + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator +(fix left, fix3 right)
         {
             return new(left + right.x, left + right.y, left + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator -(fix3 left, fix right)
         {
             return new(left.x - right, left.y - right, left.z - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator -(fix left, fix3 right)
         {
             return new(left - right.x, left - right.y, left - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator *(fix3 left, fix right)
         {
             return new(left.x * right, left.y * right, left.z * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator *(fix left, fix3 right)
         {
             return new(left * right.x, left * right.y, left * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator /(fix3 left, fix right)
         {
             return new(left.x / right, left.y / right, left.z / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix3 operator /(fix left, fix3 right)
         {
             return new(left / right.x, left / right.y, left / right.z);

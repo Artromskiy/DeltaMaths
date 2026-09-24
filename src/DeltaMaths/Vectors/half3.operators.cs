@@ -19,81 +19,97 @@ namespace Delta
             return left.x != right.x || left.y != right.y || left.z != right.z;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator +(half3 value)
         {
             return new(+value.x, +value.y, +value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator -(half3 value)
         {
             return new(-value.x, -value.y, -value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator ++(half3 value)
         {
             return new(++value.x, ++value.y, ++value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator --(half3 value)
         {
             return new(--value.x, --value.y, --value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator +(half3 left, half3 right)
         {
             return new(left.x + right.x, left.y + right.y, left.z + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator -(half3 left, half3 right)
         {
             return new(left.x - right.x, left.y - right.y, left.z - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator *(half3 left, half3 right)
         {
             return new(left.x * right.x, left.y * right.y, left.z * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator /(half3 left, half3 right)
         {
             return new(left.x / right.x, left.y / right.y, left.z / right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator +(half3 left, half right)
         {
             return new(left.x + right, left.y + right, left.z + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator +(half left, half3 right)
         {
             return new(left + right.x, left + right.y, left + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator -(half3 left, half right)
         {
             return new(left.x - right, left.y - right, left.z - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator -(half left, half3 right)
         {
             return new(left - right.x, left - right.y, left - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator *(half3 left, half right)
         {
             return new(left.x * right, left.y * right, left.z * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator *(half left, half3 right)
         {
             return new(left * right.x, left * right.y, left * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator /(half3 left, half right)
         {
             return new(left.x / right, left.y / right, left.z / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half3 operator /(half left, half3 right)
         {
             return new(left / right.x, left / right.y, left / right.z);

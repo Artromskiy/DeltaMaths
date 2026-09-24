@@ -19,81 +19,97 @@ namespace Delta
             return left.x != right.x || left.y != right.y || left.z != right.z;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator +(int3 value)
         {
             return new(+value.x, +value.y, +value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator -(int3 value)
         {
             return new(-value.x, -value.y, -value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator ++(int3 value)
         {
             return new(++value.x, ++value.y, ++value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator --(int3 value)
         {
             return new(--value.x, --value.y, --value.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator +(int3 left, int3 right)
         {
             return new(left.x + right.x, left.y + right.y, left.z + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator -(int3 left, int3 right)
         {
             return new(left.x - right.x, left.y - right.y, left.z - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator *(int3 left, int3 right)
         {
             return new(left.x * right.x, left.y * right.y, left.z * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator /(int3 left, int3 right)
         {
             return new(left.x / right.x, left.y / right.y, left.z / right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator +(int3 left, int right)
         {
             return new(left.x + right, left.y + right, left.z + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator +(int left, int3 right)
         {
             return new(left + right.x, left + right.y, left + right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator -(int3 left, int right)
         {
             return new(left.x - right, left.y - right, left.z - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator -(int left, int3 right)
         {
             return new(left - right.x, left - right.y, left - right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator *(int3 left, int right)
         {
             return new(left.x * right, left.y * right, left.z * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator *(int left, int3 right)
         {
             return new(left * right.x, left * right.y, left * right.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator /(int3 left, int right)
         {
             return new(left.x / right, left.y / right, left.z / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static int3 operator /(int left, int3 right)
         {
             return new(left / right.x, left / right.y, left / right.z);

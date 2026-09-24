@@ -9,66 +9,79 @@ namespace Delta
     public partial struct float4x3
     {
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator +(float4x3 left, float4x3 right)
         {
             return new float4x3(left.c0 + right.c0, left.c1 + right.c1, left.c2 + right.c2, left.c3 + right.c3);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator -(float4x3 left, float4x3 right)
         {
             return new float4x3(left.c0 - right.c0, left.c1 - right.c1, left.c2 - right.c2, left.c3 - right.c3);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator -(float4x3 value)
         {
             return new float4x3(-value.c0, -value.c1, -value.c2, -value.c3);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator *(float4x3 left, float right)
         {
             return new float4x3(left.c0 * right, left.c1 * right, left.c2 * right, left.c3 * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator *(float left, float4x3 right)
         {
             return new float4x3(left * right.c0, left * right.c1, left * right.c2, left * right.c3);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator /(float4x3 left, float right)
         {
             return new float4x3(left.c0 / right, left.c1 / right, left.c2 / right, left.c3 / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float3 operator *(float4x3 left, float4 right)
         {
             return new float3(left.c0.x * right.x + left.c1.x * right.y + left.c2.x * right.z + left.c3.x * right.w, left.c0.y * right.x + left.c1.y * right.y + left.c2.y * right.z + left.c3.y * right.w, left.c0.z * right.x + left.c1.z * right.y + left.c2.z * right.z + left.c3.z * right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4 operator *(float3 left, float4x3 right)
         {
             return new float4(left.x * right.c0.x + left.y * right.c0.y + left.z * right.c0.z, left.x * right.c1.x + left.y * right.c1.y + left.z * right.c1.z, left.x * right.c2.x + left.y * right.c2.y + left.z * right.c2.z, left.x * right.c3.x + left.y * right.c3.y + left.z * right.c3.z);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static bool operator ==(float4x3 left, float4x3 right)
         {
             return left.c0 == right.c0 && left.c1 == right.c1 && left.c2 == right.c2 && left.c3 == right.c3;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static bool operator !=(float4x3 left, float4x3 right)
         {
             return !(left == right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float2x3 operator *(float4x3 left, float2x4 right)
         {
             return new float2x3(left * right.c0, left * right.c1);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float3x3 operator *(float4x3 left, float3x4 right)
         {
             return new float3x3(left * right.c0, left * right.c1, left * right.c2);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float4x3 operator *(float4x3 left, float4x4 right)
         {
             return new float4x3(left * right.c0, left * right.c1, left * right.c2, left * right.c3);

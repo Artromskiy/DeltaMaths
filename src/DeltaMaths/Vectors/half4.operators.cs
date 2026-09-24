@@ -19,81 +19,97 @@ namespace Delta
             return left.x != right.x || left.y != right.y || left.z != right.z || left.w != right.w;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator +(half4 value)
         {
             return new(+value.x, +value.y, +value.z, +value.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator -(half4 value)
         {
             return new(-value.x, -value.y, -value.z, -value.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator ++(half4 value)
         {
             return new(++value.x, ++value.y, ++value.z, ++value.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator --(half4 value)
         {
             return new(--value.x, --value.y, --value.z, --value.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator +(half4 left, half4 right)
         {
             return new(left.x + right.x, left.y + right.y, left.z + right.z, left.w + right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator -(half4 left, half4 right)
         {
             return new(left.x - right.x, left.y - right.y, left.z - right.z, left.w - right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator *(half4 left, half4 right)
         {
             return new(left.x * right.x, left.y * right.y, left.z * right.z, left.w * right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator /(half4 left, half4 right)
         {
             return new(left.x / right.x, left.y / right.y, left.z / right.z, left.w / right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator +(half4 left, half right)
         {
             return new(left.x + right, left.y + right, left.z + right, left.w + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator +(half left, half4 right)
         {
             return new(left + right.x, left + right.y, left + right.z, left + right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator -(half4 left, half right)
         {
             return new(left.x - right, left.y - right, left.z - right, left.w - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator -(half left, half4 right)
         {
             return new(left - right.x, left - right.y, left - right.z, left - right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator *(half4 left, half right)
         {
             return new(left.x * right, left.y * right, left.z * right, left.w * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator *(half left, half4 right)
         {
             return new(left * right.x, left * right.y, left * right.z, left * right.w);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator /(half4 left, half right)
         {
             return new(left.x / right, left.y / right, left.z / right, left.w / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half4 operator /(half left, half4 right)
         {
             return new(left / right.x, left / right.y, left / right.z, left / right.w);

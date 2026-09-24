@@ -19,76 +19,91 @@ namespace Delta
             return left.x != right.x || left.y != right.y;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator -(fix2 value)
         {
             return new(-value.x, -value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator ++(fix2 value)
         {
             return new(++value.x, ++value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator --(fix2 value)
         {
             return new(--value.x, --value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator +(fix2 left, fix2 right)
         {
             return new(left.x + right.x, left.y + right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator -(fix2 left, fix2 right)
         {
             return new(left.x - right.x, left.y - right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator *(fix2 left, fix2 right)
         {
             return new(left.x * right.x, left.y * right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator /(fix2 left, fix2 right)
         {
             return new(left.x / right.x, left.y / right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator +(fix2 left, fix right)
         {
             return new(left.x + right, left.y + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator +(fix left, fix2 right)
         {
             return new(left + right.x, left + right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator -(fix2 left, fix right)
         {
             return new(left.x - right, left.y - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator -(fix left, fix2 right)
         {
             return new(left - right.x, left - right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator *(fix2 left, fix right)
         {
             return new(left.x * right, left.y * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator *(fix left, fix2 right)
         {
             return new(left * right.x, left * right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator /(fix2 left, fix right)
         {
             return new(left.x / right, left.y / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static fix2 operator /(fix left, fix2 right)
         {
             return new(left / right.x, left / right.y);

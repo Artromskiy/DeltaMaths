@@ -19,81 +19,97 @@ namespace Delta
             return left.x != right.x || left.y != right.y;
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator +(double2 value)
         {
             return new(+value.x, +value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator -(double2 value)
         {
             return new(-value.x, -value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator ++(double2 value)
         {
             return new(++value.x, ++value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator --(double2 value)
         {
             return new(--value.x, --value.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator +(double2 left, double2 right)
         {
             return new(left.x + right.x, left.y + right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator -(double2 left, double2 right)
         {
             return new(left.x - right.x, left.y - right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator *(double2 left, double2 right)
         {
             return new(left.x * right.x, left.y * right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator /(double2 left, double2 right)
         {
             return new(left.x / right.x, left.y / right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator +(double2 left, double right)
         {
             return new(left.x + right, left.y + right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator +(double left, double2 right)
         {
             return new(left + right.x, left + right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator -(double2 left, double right)
         {
             return new(left.x - right, left.y - right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator -(double left, double2 right)
         {
             return new(left - right.x, left - right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator *(double2 left, double right)
         {
             return new(left.x * right, left.y * right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator *(double left, double2 right)
         {
             return new(left * right.x, left * right.y);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator /(double2 left, double right)
         {
             return new(left.x / right, left.y / right);
         }
 
+        [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static double2 operator /(double left, double2 right)
         {
             return new(left / right.x, left / right.y);
