@@ -11,12 +11,12 @@ namespace Delta
 
         public static fix2 Sqrt(fix2 value)
         {
-            return new(DeltaMaths.Sqrt(value.x), DeltaMaths.Sqrt(value.y));
+            return new(Maths.Sqrt(value.x), Maths.Sqrt(value.y));
         }
 
         public static fix2 InverseSqrt(fix2 value)
         {
-            return new(DeltaMaths.InverseSqrt(value.x), DeltaMaths.InverseSqrt(value.y));
+            return new(Maths.InverseSqrt(value.x), Maths.InverseSqrt(value.y));
         }
     }
 }

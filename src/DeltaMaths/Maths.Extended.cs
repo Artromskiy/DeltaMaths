@@ -2,7 +2,7 @@ using System.Runtime.CompilerServices;
 
 namespace Delta
 {
-    public partial class DeltaMaths
+    public static partial class Maths
     {
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float SmoothDamp(float current, float target, ref float velocity, float smoothTime, float deltaTime)

@@ -11,52 +11,52 @@ namespace Delta
 
         public static float2 Min(float2 a, float2 b)
         {
-            return new(DeltaMaths.Min(a.x, b.x), DeltaMaths.Min(a.y, b.y));
+            return new(Maths.Min(a.x, b.x), Maths.Min(a.y, b.y));
         }
 
         public static float2 Min(float2 a, float b)
         {
-            return new(DeltaMaths.Min(a.x, b), DeltaMaths.Min(a.y, b));
+            return new(Maths.Min(a.x, b), Maths.Min(a.y, b));
         }
 
         public static float2 Min(float a, float2 b)
         {
-            return new(DeltaMaths.Min(a, b.x), DeltaMaths.Min(a, b.y));
+            return new(Maths.Min(a, b.x), Maths.Min(a, b.y));
         }
 
         public static float2 Max(float2 a, float2 b)
         {
-            return new(DeltaMaths.Max(a.x, b.x), DeltaMaths.Max(a.y, b.y));
+            return new(Maths.Max(a.x, b.x), Maths.Max(a.y, b.y));
         }
 
         public static float2 Max(float2 a, float b)
         {
-            return new(DeltaMaths.Max(a.x, b), DeltaMaths.Max(a.y, b));
+            return new(Maths.Max(a.x, b), Maths.Max(a.y, b));
         }
 
         public static float2 Max(float a, float2 b)
         {
-            return new(DeltaMaths.Max(a, b.x), DeltaMaths.Max(a, b.y));
+            return new(Maths.Max(a, b.x), Maths.Max(a, b.y));
         }
 
         public static float2 Clamp(float2 value, float min, float max)
         {
-            return new(DeltaMaths.Clamp(value.x, min, max), DeltaMaths.Clamp(value.y, min, max));
+            return new(Maths.Clamp(value.x, min, max), Maths.Clamp(value.y, min, max));
         }
 
         public static float2 Clamp(float2 value, float2 min, float2 max)
         {
-            return new(DeltaMaths.Clamp(value.x, min.x, max.x), DeltaMaths.Clamp(value.y, min.y, max.y));
+            return new(Maths.Clamp(value.x, min.x, max.x), Maths.Clamp(value.y, min.y, max.y));
         }
 
         public static float2 Abs(float2 value)
         {
-            return new(DeltaMaths.Abs(value.x), DeltaMaths.Abs(value.y));
+            return new(Maths.Abs(value.x), Maths.Abs(value.y));
         }
 
         public static float2 Sign(float2 value)
         {
-            return new(DeltaMaths.Sign(value.x), DeltaMaths.Sign(value.y));
+            return new(Maths.Sign(value.x), Maths.Sign(value.y));
         }
 
         public static float Sum(float2 value)
@@ -66,94 +66,94 @@ namespace Delta
 
         public static float2 Lerp(float2 a, float2 b, float t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t), DeltaMaths.Lerp(a.y, b.y, t));
+            return new(Maths.Lerp(a.x, b.x, t), Maths.Lerp(a.y, b.y, t));
         }
 
         public static float2 Lerp(float2 a, float2 b, float2 t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t.x), DeltaMaths.Lerp(a.y, b.y, t.y));
+            return new(Maths.Lerp(a.x, b.x, t.x), Maths.Lerp(a.y, b.y, t.y));
         }
 
         public static float2 InvLerp(float2 edge0, float2 edge1, float2 value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value.x), DeltaMaths.InvLerp(edge0.y, edge1.y, value.y));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value.x), Maths.InvLerp(edge0.y, edge1.y, value.y));
         }
 
         public static float2 InvLerp(float2 edge0, float2 edge1, float value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value), DeltaMaths.InvLerp(edge0.y, edge1.y, value));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value), Maths.InvLerp(edge0.y, edge1.y, value));
         }
 
         public static float2 Smoothstep(float2 edge0, float2 edge1, float2 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0.x, edge1.x, value.x), DeltaMaths.Smoothstep(edge0.y, edge1.y, value.y));
+            return new(Maths.Smoothstep(edge0.x, edge1.x, value.x), Maths.Smoothstep(edge0.y, edge1.y, value.y));
         }
 
         public static float2 Smoothstep(float edge0, float edge1, float2 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0, edge1, value.x), DeltaMaths.Smoothstep(edge0, edge1, value.y));
+            return new(Maths.Smoothstep(edge0, edge1, value.x), Maths.Smoothstep(edge0, edge1, value.y));
         }
 
         public static float2 Step(float2 edge, float2 value)
         {
-            return new(DeltaMaths.Step(edge.x, value.x), DeltaMaths.Step(edge.y, value.y));
+            return new(Maths.Step(edge.x, value.x), Maths.Step(edge.y, value.y));
         }
 
         public static float2 Step(float edge, float2 value)
         {
-            return new(DeltaMaths.Step(edge, value.x), DeltaMaths.Step(edge, value.y));
+            return new(Maths.Step(edge, value.x), Maths.Step(edge, value.y));
         }
 
         public static float2 Saturate(float2 value)
         {
-            return new(DeltaMaths.Saturate(value.x), DeltaMaths.Saturate(value.y));
+            return new(Maths.Saturate(value.x), Maths.Saturate(value.y));
         }
 
         public static float2 Fma(float2 a, float2 b, float2 c)
         {
-            return new(DeltaMaths.Fma(a.x, b.x, c.x), DeltaMaths.Fma(a.y, b.y, c.y));
+            return new(Maths.Fma(a.x, b.x, c.x), Maths.Fma(a.y, b.y, c.y));
         }
 
         public static float2 Remap(float2 value, float2 sourceFrom, float2 sourceTo, float2 targetFrom, float2 targetTo)
         {
-            return new(DeltaMaths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), DeltaMaths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y));
+            return new(Maths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), Maths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y));
         }
 
         public static float2 Mod(float2 x, float2 y)
         {
-            return new(DeltaMaths.Mod(x.x, y.x), DeltaMaths.Mod(x.y, y.y));
+            return new(Maths.Mod(x.x, y.x), Maths.Mod(x.y, y.y));
         }
 
         public static float2 Mod(float2 x, float y)
         {
-            return new(DeltaMaths.Mod(x.x, y), DeltaMaths.Mod(x.y, y));
+            return new(Maths.Mod(x.x, y), Maths.Mod(x.y, y));
         }
 
         public static float2 Modf(float2 value, out float2 integerPart)
         {
-            var fractionalx = DeltaMaths.Modf(value.x, out var integerx);
-            var fractionaly = DeltaMaths.Modf(value.y, out var integery);
+            var fractionalx = Maths.Modf(value.x, out var integerx);
+            var fractionaly = Maths.Modf(value.y, out var integery);
             integerPart = new(integerx, integery);
             return new(fractionalx, fractionaly);
         }
 
         public static float2 Frexp(float2 value, out int2 exponent)
         {
-            var mantissax = DeltaMaths.Frexp(value.x, out var exponentx);
-            var mantissay = DeltaMaths.Frexp(value.y, out var exponenty);
+            var mantissax = Maths.Frexp(value.x, out var exponentx);
+            var mantissay = Maths.Frexp(value.y, out var exponenty);
             exponent = new(exponentx, exponenty);
             return new(mantissax, mantissay);
         }
 
         public static float2 Ldexp(float2 value, int2 exponent)
         {
-            return new(DeltaMaths.Ldexp(value.x, exponent.x), DeltaMaths.Ldexp(value.y, exponent.y));
+            return new(Maths.Ldexp(value.x, exponent.x), Maths.Ldexp(value.y, exponent.y));
         }
 
         public static uint PackUnorm2x16(float2 value)
         {
-            var x = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.x, 0f, 1f) * 65535f);
-            var y = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.y, 0f, 1f) * 65535f);
+            var x = (uint)Maths.RoundEven(Maths.Clamp(value.x, 0f, 1f) * 65535f);
+            var y = (uint)Maths.RoundEven(Maths.Clamp(value.y, 0f, 1f) * 65535f);
             return x | (y << 16);
         }
 
@@ -164,18 +164,18 @@ namespace Delta
 
         public static uint PackHalf2x16(float2 value)
         {
-            return DeltaMaths.PackHalf(value.x) | (DeltaMaths.PackHalf(value.y) << 16);
+            return Maths.PackHalf(value.x) | (Maths.PackHalf(value.y) << 16);
         }
 
         public static float2 UnpackHalf2x16(uint value)
         {
-            return new(DeltaMaths.UnpackHalf(value & 0xffffu), DeltaMaths.UnpackHalf(value >> 16));
+            return new(Maths.UnpackHalf(value & 0xffffu), Maths.UnpackHalf(value >> 16));
         }
 
         public static uint PackSnorm2x16(float2 value)
         {
-            var x = unchecked((uint)(ushort)(short)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.x, -1f, 1f) * 32767f));
-            var y = unchecked((uint)(ushort)(short)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.y, -1f, 1f) * 32767f));
+            var x = unchecked((uint)(ushort)(short)Maths.RoundEven(Maths.Clamp(value.x, -1f, 1f) * 32767f));
+            var y = unchecked((uint)(ushort)(short)Maths.RoundEven(Maths.Clamp(value.y, -1f, 1f) * 32767f));
             return x | (y << 16);
         }
 
@@ -184,68 +184,68 @@ namespace Delta
             var x = unchecked((short)(value & 0xffffu));
             var y = unchecked((short)(value >> 16));
             return new(
-                DeltaMaths.Clamp(x / 32767f, -1f, 1f),
-                DeltaMaths.Clamp(y / 32767f, -1f, 1f));
+                Maths.Clamp(x / 32767f, -1f, 1f),
+                Maths.Clamp(y / 32767f, -1f, 1f));
         }
 
         public static int2 FloatBitsToInt(float2 value)
         {
-            return new(DeltaMaths.FloatBitsToInt(value.x), DeltaMaths.FloatBitsToInt(value.y));
+            return new(Maths.FloatBitsToInt(value.x), Maths.FloatBitsToInt(value.y));
         }
 
         public static uint2 FloatBitsToUint(float2 value)
         {
-            return new(DeltaMaths.FloatBitsToUint(value.x), DeltaMaths.FloatBitsToUint(value.y));
+            return new(Maths.FloatBitsToUint(value.x), Maths.FloatBitsToUint(value.y));
         }
 
         public static float2 IntBitsToFloat(int2 value)
         {
-            return new(DeltaMaths.IntBitsToFloat(value.x), DeltaMaths.IntBitsToFloat(value.y));
+            return new(Maths.IntBitsToFloat(value.x), Maths.IntBitsToFloat(value.y));
         }
 
         public static float2 UintBitsToFloat(uint2 value)
         {
-            return new(DeltaMaths.UintBitsToFloat(value.x), DeltaMaths.UintBitsToFloat(value.y));
+            return new(Maths.UintBitsToFloat(value.x), Maths.UintBitsToFloat(value.y));
         }
 
         public static float2 Floor(float2 value)
         {
-            return new(DeltaMaths.Floor(value.x), DeltaMaths.Floor(value.y));
+            return new(Maths.Floor(value.x), Maths.Floor(value.y));
         }
 
         public static float2 Ceil(float2 value)
         {
-            return new(DeltaMaths.Ceil(value.x), DeltaMaths.Ceil(value.y));
+            return new(Maths.Ceil(value.x), Maths.Ceil(value.y));
         }
 
         public static float2 Round(float2 value)
         {
-            return new(DeltaMaths.Round(value.x), DeltaMaths.Round(value.y));
+            return new(Maths.Round(value.x), Maths.Round(value.y));
         }
 
         public static float2 RoundEven(float2 value)
         {
-            return new(DeltaMaths.RoundEven(value.x), DeltaMaths.RoundEven(value.y));
+            return new(Maths.RoundEven(value.x), Maths.RoundEven(value.y));
         }
 
         public static float2 Truncate(float2 value)
         {
-            return new(DeltaMaths.Truncate(value.x), DeltaMaths.Truncate(value.y));
+            return new(Maths.Truncate(value.x), Maths.Truncate(value.y));
         }
 
         public static float2 Fract(float2 value)
         {
-            return new(DeltaMaths.Fract(value.x), DeltaMaths.Fract(value.y));
+            return new(Maths.Fract(value.x), Maths.Fract(value.y));
         }
 
         public static float2 Radians(float2 value)
         {
-            return new(DeltaMaths.Radians(value.x), DeltaMaths.Radians(value.y));
+            return new(Maths.Radians(value.x), Maths.Radians(value.y));
         }
 
         public static float2 Degrees(float2 value)
         {
-            return new(DeltaMaths.Degrees(value.x), DeltaMaths.Degrees(value.y));
+            return new(Maths.Degrees(value.x), Maths.Degrees(value.y));
         }
     }
 }

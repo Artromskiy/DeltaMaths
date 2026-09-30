@@ -33,7 +33,7 @@ namespace Delta
         public static bool TryInverse(double4x4 value, out double4x4 result)
         {
             var determinant = Determinant(value);
-            if (DeltaMaths.Abs(determinant) <= 1e-12) { result = default; return false; }
+            if (Maths.Abs(determinant) <= 1e-12) { result = default; return false; }
             var inverse = 1.0 / determinant;
             static double minor(double a11, double a12, double a13, double a21, double a22, double a23, double a31, double a32, double a33) => a11 * (a22 * a33 - a23 * a32) - a12 * (a21 * a33 - a23 * a31) + a13 * (a21 * a32 - a22 * a31);
             result = new double4x4(

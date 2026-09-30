@@ -61,7 +61,7 @@ namespace Delta.Tests
         public static void MatrixAlgebra()
         {
             var translation = new float3(4f, -2f, 7f);
-            var rotation = quaternion.CreateFromAxisAngle(new float3(0f, 1f, 0f), DeltaMaths.Radians(90f));
+            var rotation = quaternion.CreateFromAxisAngle(new float3(0f, 1f, 0f), Maths.Radians(90f));
             var scale = new float3(2f, 3f, 4f);
             var matrix = float4x4.CreateTRS(translation, rotation, scale);
 
@@ -157,7 +157,7 @@ namespace Delta.Tests
         public static void QuaternionAlgebra()
         {
             var axis = new float3(0f, 1f, 0f);
-            var rotation = quaternion.CreateFromAxisAngle(axis, DeltaMaths.Radians(90f));
+            var rotation = quaternion.CreateFromAxisAngle(axis, Maths.Radians(90f));
             AssertEx.Near(new float3(0f, 0f, 1f), rotation * new float3(1f, 0f, 0f), 0.0002f);
             AssertEx.Equal(quaternion.identity, quaternion.NormalizeSafe(new quaternion(0f, 0f, 0f, 0f)));
             AssertEx.True(!quaternion.TryInverse(new quaternion(0f, 0f, 0f, 0f), out _));
@@ -167,7 +167,7 @@ namespace Delta.Tests
             quaternion.ToAxisAngle(rotation, out var recoveredAxis, out var recoveredAngle);
             var axisSign = float3.Dot(recoveredAxis, axis) < 0f ? -1f : 1f;
             AssertEx.Near(axis, recoveredAxis * axisSign, 0.0002f);
-            AssertEx.Near(DeltaMaths.Radians(90f), recoveredAngle * axisSign, 0.0002f);
+            AssertEx.Near(Maths.Radians(90f), recoveredAngle * axisSign, 0.0002f);
             AssertQuaternionEquivalent(rotation, quaternion.CreateFromAxisAngle(recoveredAxis, recoveredAngle), 0.0002f);
         }
 
@@ -192,7 +192,7 @@ namespace Delta.Tests
             AssertEx.Near(0f, lookTo.M43);
             AssertEx.Near(1f, lookTo.M44);
 
-            var projection = float4x4.CreatePerspectiveFieldOfViewLeftHanded(DeltaMaths.Radians(60f), 1.6f, 0.1f, 100f);
+            var projection = float4x4.CreatePerspectiveFieldOfViewLeftHanded(Maths.Radians(60f), 1.6f, 0.1f, 100f);
             var near = 0.1f;
             var far = 100f;
             var range = far / (far - near);
@@ -959,7 +959,7 @@ namespace Delta.Tests
         private static void AssertQuaternionEquivalent(quaternion expected, quaternion actual, float tolerance)
         {
             var dot = quaternion.Dot(expected, actual);
-            AssertEx.True(DeltaMaths.Abs(DeltaMaths.Abs(dot) - 1f) <= tolerance, $"Expected equivalent rotations, dot={dot}.");
+            AssertEx.True(Maths.Abs(Maths.Abs(dot) - 1f) <= tolerance, $"Expected equivalent rotations, dot={dot}.");
         }
 
         private static float3 Float4ToPoint(float4 point)

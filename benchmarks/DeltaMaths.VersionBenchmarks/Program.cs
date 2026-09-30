@@ -17,8 +17,8 @@ public static class Program
     public static void Main(string[] args)
     {
         args = BenchmarkSettings.Configure(args);
-        var baselineRoot = ResolveVersionRoot("BASELINE_ROOT", "DeltaMaths.BaselineRoot");
-        var candidateRoot = ResolveVersionRoot("CANDIDATE_ROOT", "DeltaMaths.CandidateRoot");
+        var baselineRoot = ResolveVersionRoot("BASELINE_ROOT", "Maths.BaselineRoot");
+        var candidateRoot = ResolveVersionRoot("CANDIDATE_ROOT", "Maths.CandidateRoot");
 
         VersionBenchmarkSmoke.Run();
         if (args.Length > 0 && string.Equals(args[0], "smoke", StringComparison.OrdinalIgnoreCase))

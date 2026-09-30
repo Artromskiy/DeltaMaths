@@ -2,7 +2,7 @@ using System;
 
 namespace Delta
 {
-    // Keeps the public DeltaMaths facade available on netstandard2.0, where MathF
+    // Keeps the public Maths facade available on netstandard2.0, where MathF
     // and several newer System.Math members are not part of the contract.
     internal static class MathF
     {

@@ -11,77 +11,77 @@ namespace Delta
 
         public static half4 Sin(half4 value)
         {
-            return new(DeltaMaths.Sin(value.x), DeltaMaths.Sin(value.y), DeltaMaths.Sin(value.z), DeltaMaths.Sin(value.w));
+            return new(Maths.Sin(value.x), Maths.Sin(value.y), Maths.Sin(value.z), Maths.Sin(value.w));
         }
 
         public static half4 Cos(half4 value)
         {
-            return new(DeltaMaths.Cos(value.x), DeltaMaths.Cos(value.y), DeltaMaths.Cos(value.z), DeltaMaths.Cos(value.w));
+            return new(Maths.Cos(value.x), Maths.Cos(value.y), Maths.Cos(value.z), Maths.Cos(value.w));
         }
 
         public static half4 Tan(half4 value)
         {
-            return new(DeltaMaths.Tan(value.x), DeltaMaths.Tan(value.y), DeltaMaths.Tan(value.z), DeltaMaths.Tan(value.w));
+            return new(Maths.Tan(value.x), Maths.Tan(value.y), Maths.Tan(value.z), Maths.Tan(value.w));
         }
 
         public static half4 Asin(half4 value)
         {
-            return new(DeltaMaths.Asin(value.x), DeltaMaths.Asin(value.y), DeltaMaths.Asin(value.z), DeltaMaths.Asin(value.w));
+            return new(Maths.Asin(value.x), Maths.Asin(value.y), Maths.Asin(value.z), Maths.Asin(value.w));
         }
 
         public static half4 Acos(half4 value)
         {
-            return new(DeltaMaths.Acos(value.x), DeltaMaths.Acos(value.y), DeltaMaths.Acos(value.z), DeltaMaths.Acos(value.w));
+            return new(Maths.Acos(value.x), Maths.Acos(value.y), Maths.Acos(value.z), Maths.Acos(value.w));
         }
 
         public static half4 Atan(half4 value)
         {
-            return new(DeltaMaths.Atan(value.x), DeltaMaths.Atan(value.y), DeltaMaths.Atan(value.z), DeltaMaths.Atan(value.w));
+            return new(Maths.Atan(value.x), Maths.Atan(value.y), Maths.Atan(value.z), Maths.Atan(value.w));
         }
 
         public static half4 Atan2(half4 y, half4 x)
         {
-            return new(DeltaMaths.Atan2(y.x, x.x), DeltaMaths.Atan2(y.y, x.y), DeltaMaths.Atan2(y.z, x.z), DeltaMaths.Atan2(y.w, x.w));
+            return new(Maths.Atan2(y.x, x.x), Maths.Atan2(y.y, x.y), Maths.Atan2(y.z, x.z), Maths.Atan2(y.w, x.w));
         }
 
         public static half4 Atan2(half4 y, half x)
         {
-            return new(DeltaMaths.Atan2(y.x, x), DeltaMaths.Atan2(y.y, x), DeltaMaths.Atan2(y.z, x), DeltaMaths.Atan2(y.w, x));
+            return new(Maths.Atan2(y.x, x), Maths.Atan2(y.y, x), Maths.Atan2(y.z, x), Maths.Atan2(y.w, x));
         }
 
         public static half4 Atan2(half y, half4 x)
         {
-            return new(DeltaMaths.Atan2(y, x.x), DeltaMaths.Atan2(y, x.y), DeltaMaths.Atan2(y, x.z), DeltaMaths.Atan2(y, x.w));
+            return new(Maths.Atan2(y, x.x), Maths.Atan2(y, x.y), Maths.Atan2(y, x.z), Maths.Atan2(y, x.w));
         }
 
         public static half4 Sinh(half4 value)
         {
-            return new(DeltaMaths.Sinh(value.x), DeltaMaths.Sinh(value.y), DeltaMaths.Sinh(value.z), DeltaMaths.Sinh(value.w));
+            return new(Maths.Sinh(value.x), Maths.Sinh(value.y), Maths.Sinh(value.z), Maths.Sinh(value.w));
         }
 
         public static half4 Cosh(half4 value)
         {
-            return new(DeltaMaths.Cosh(value.x), DeltaMaths.Cosh(value.y), DeltaMaths.Cosh(value.z), DeltaMaths.Cosh(value.w));
+            return new(Maths.Cosh(value.x), Maths.Cosh(value.y), Maths.Cosh(value.z), Maths.Cosh(value.w));
         }
 
         public static half4 Tanh(half4 value)
         {
-            return new(DeltaMaths.Tanh(value.x), DeltaMaths.Tanh(value.y), DeltaMaths.Tanh(value.z), DeltaMaths.Tanh(value.w));
+            return new(Maths.Tanh(value.x), Maths.Tanh(value.y), Maths.Tanh(value.z), Maths.Tanh(value.w));
         }
 
         public static half4 Asinh(half4 value)
         {
-            return new(DeltaMaths.Asinh(value.x), DeltaMaths.Asinh(value.y), DeltaMaths.Asinh(value.z), DeltaMaths.Asinh(value.w));
+            return new(Maths.Asinh(value.x), Maths.Asinh(value.y), Maths.Asinh(value.z), Maths.Asinh(value.w));
         }
 
         public static half4 Acosh(half4 value)
         {
-            return new(DeltaMaths.Acosh(value.x), DeltaMaths.Acosh(value.y), DeltaMaths.Acosh(value.z), DeltaMaths.Acosh(value.w));
+            return new(Maths.Acosh(value.x), Maths.Acosh(value.y), Maths.Acosh(value.z), Maths.Acosh(value.w));
         }
 
         public static half4 Atanh(half4 value)
         {
-            return new(DeltaMaths.Atanh(value.x), DeltaMaths.Atanh(value.y), DeltaMaths.Atanh(value.z), DeltaMaths.Atanh(value.w));
+            return new(Maths.Atanh(value.x), Maths.Atanh(value.y), Maths.Atanh(value.z), Maths.Atanh(value.w));
         }
     }
 }

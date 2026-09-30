@@ -4,7 +4,7 @@ using System.Runtime.InteropServices;
 
 namespace Delta
 {
-    public static partial class DeltaMaths
+    public static partial class Maths
     {
         private const int FloatExponentBias = 127;
         private const uint FloatMantissaMask = 0x007fffffu;

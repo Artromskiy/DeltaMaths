@@ -107,10 +107,9 @@ var length = Maths.Sqrt(value);
 The lowercase `maths.*` facade and `using static Delta.maths` are reserved
 for shader-authoring code. The provider intentionally keeps the case-only
 `Maths`/`maths` pair; this is the scoped reason for its CA1708/CA1724
-suppression. `DeltaMaths` is the provider's established
-implementation name and a forwarding target for compatibility; new consumer
-code must not call it directly. The provider itself may use `System.Math` and
-`System.MathF` inside `Maths.cs`, `Maths.half.cs` and `MathCompat.cs` to
+suppression. `Maths` owns the scalar implementations and is also the target
+for the generated vector operations. The provider itself may use `System.Math`
+and `System.MathF` inside `Maths.cs`, `Maths.half.cs` and `MathCompat.cs` to
 implement the portable scalar primitives. This is the only provider exception;
 do not replace these calls with ad-hoc numerical approximations.
 

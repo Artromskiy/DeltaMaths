@@ -257,7 +257,7 @@ namespace Delta
         public static half Parse(string value, IFormatProvider formatProvider) => new(float.Parse(value, formatProvider));
     }
 
-    public static partial class DeltaMaths
+    public static partial class Maths
     {
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static half Abs(half value) => new(MathF.Abs(value.ToSingle()));

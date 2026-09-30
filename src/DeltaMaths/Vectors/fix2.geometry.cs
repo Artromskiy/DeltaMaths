@@ -21,7 +21,7 @@ namespace Delta
 
         public static fix Length(fix2 value)
         {
-            return DeltaMaths.Sqrt(SqrLength(value));
+            return Maths.Sqrt(SqrLength(value));
         }
 
         public static fix Distance(fix2 a, fix2 b)
@@ -42,13 +42,13 @@ namespace Delta
         public static fix2 NormalizeSafe(fix2 value)
         {
             var sqrLength = SqrLength(value);
-            return sqrLength <= 0 ? zero : value * DeltaMaths.InverseSqrt(sqrLength);
+            return sqrLength <= 0 ? zero : value * Maths.InverseSqrt(sqrLength);
         }
 
         public static fix2 NormalizeSafe(fix2 value, fix2 fallback)
         {
             var sqrLength = SqrLength(value);
-            return sqrLength <= 0 ? fallback : value * DeltaMaths.InverseSqrt(sqrLength);
+            return sqrLength <= 0 ? fallback : value * Maths.InverseSqrt(sqrLength);
         }
 
         public static fix2 FaceForward(fix2 N, fix2 I, fix2 Nref)
@@ -66,7 +66,7 @@ namespace Delta
             var dNI = Dot(N, I);
             var k = 1 - eta * eta * (1 - dNI * dNI);
             if (k < 0) return zero;
-            return eta * I - (eta * dNI + DeltaMaths.Sqrt(k)) * N;
+            return eta * I - (eta * dNI + Maths.Sqrt(k)) * N;
         }
 
         public static fix2 Project(fix2 value, fix2 onto)
@@ -82,28 +82,28 @@ namespace Delta
 
         public static fix2 ClampLength(fix2 value, fix maxLength)
         {
-            maxLength = DeltaMaths.Max(maxLength, 0);
+            maxLength = Maths.Max(maxLength, 0);
             var sqrLength = SqrLength(value);
             if (sqrLength > maxLength * maxLength)
             {
-                return value * maxLength * DeltaMaths.InverseSqrt(sqrLength);
+                return value * maxLength * Maths.InverseSqrt(sqrLength);
             }
             return value;
         }
 
         public static fix2 MoveTowards(fix2 current, fix2 target, fix maxDelta)
         {
-            maxDelta = DeltaMaths.Max(maxDelta, 0);
+            maxDelta = Maths.Max(maxDelta, 0);
             var delta = target - current;
             var sqrDistance = SqrLength(delta);
             if (sqrDistance == 0 || sqrDistance <= maxDelta * maxDelta)
                 return target;
-            return current + delta * maxDelta * DeltaMaths.InverseSqrt(sqrDistance);
+            return current + delta * maxDelta * Maths.InverseSqrt(sqrDistance);
         }
 
         public static fix2 SmoothDamp(fix2 source, fix2 target, ref fix2 velocity, fix smoothTime, fix deltaTime)
         {
-            return new(DeltaMaths.SmoothDamp(source.x, target.x, ref velocity.x, smoothTime, deltaTime), DeltaMaths.SmoothDamp(source.y, target.y, ref velocity.y, smoothTime, deltaTime));
+            return new(Maths.SmoothDamp(source.x, target.x, ref velocity.x, smoothTime, deltaTime), Maths.SmoothDamp(source.y, target.y, ref velocity.y, smoothTime, deltaTime));
         }
     }
 }

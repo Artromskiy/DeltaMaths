@@ -248,7 +248,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Sin(_inputs.ScalarA[i]);
+            sum += RuntimeMaths.Maths.Sin(_inputs.ScalarA[i]);
         return sum;
     }
 
@@ -256,7 +256,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Cos(_inputs.ScalarA[i]);
+            sum += RuntimeMaths.Maths.Cos(_inputs.ScalarA[i]);
         return sum;
     }
 
@@ -264,7 +264,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Sqrt(_inputs.Positive[i]);
+            sum += RuntimeMaths.Maths.Sqrt(_inputs.Positive[i]);
         return sum;
     }
 
@@ -272,7 +272,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.InverseSqrt(_inputs.Positive[i]);
+            sum += RuntimeMaths.Maths.InverseSqrt(_inputs.Positive[i]);
         return sum;
     }
 
@@ -280,7 +280,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Lerp(_inputs.ScalarA[i], _inputs.ScalarB[i], 0.35f);
+            sum += RuntimeMaths.Maths.Lerp(_inputs.ScalarA[i], _inputs.ScalarB[i], 0.35f);
         return sum;
     }
 
@@ -288,7 +288,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Clamp(_inputs.ScalarA[i], -0.25f, 0.25f);
+            sum += RuntimeMaths.Maths.Clamp(_inputs.ScalarA[i], -0.25f, 0.25f);
         return sum;
     }
 
@@ -296,7 +296,7 @@ public sealed class DeltaMathsScenario : IDeltaMathsScenario
     {
         var sum = 0f;
         for (var i = 0; i < _inputs.Count; i++)
-            sum += RuntimeMaths.DeltaMaths.Atan2(_inputs.ScalarA[i], _inputs.ScalarB[i]);
+            sum += RuntimeMaths.Maths.Atan2(_inputs.ScalarA[i], _inputs.ScalarB[i]);
         return sum;
     }
 

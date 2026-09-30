@@ -21,7 +21,7 @@ namespace Delta
 
         public static float Length(float3 value)
         {
-            return DeltaMaths.Sqrt(SqrLength(value));
+            return Maths.Sqrt(SqrLength(value));
         }
 
         public static float Distance(float3 a, float3 b)
@@ -42,13 +42,13 @@ namespace Delta
         public static float3 NormalizeSafe(float3 value)
         {
             var sqrLength = SqrLength(value);
-            return sqrLength <= 1.17549435E-38f ? zero : value * DeltaMaths.InverseSqrt(sqrLength);
+            return sqrLength <= 1.17549435E-38f ? zero : value * Maths.InverseSqrt(sqrLength);
         }
 
         public static float3 NormalizeSafe(float3 value, float3 fallback)
         {
             var sqrLength = SqrLength(value);
-            return sqrLength <= 1.17549435E-38f ? fallback : value * DeltaMaths.InverseSqrt(sqrLength);
+            return sqrLength <= 1.17549435E-38f ? fallback : value * Maths.InverseSqrt(sqrLength);
         }
 
         public static float3 FaceForward(float3 N, float3 I, float3 Nref)
@@ -66,7 +66,7 @@ namespace Delta
             var dNI = Dot(N, I);
             var k = 1 - eta * eta * (1 - dNI * dNI);
             if (k < 0) return zero;
-            return eta * I - (eta * dNI + DeltaMaths.Sqrt(k)) * N;
+            return eta * I - (eta * dNI + Maths.Sqrt(k)) * N;
         }
 
         public static float3 Project(float3 value, float3 onto)
@@ -82,28 +82,28 @@ namespace Delta
 
         public static float3 ClampLength(float3 value, float maxLength)
         {
-            maxLength = DeltaMaths.Max(maxLength, 0);
+            maxLength = Maths.Max(maxLength, 0);
             var sqrLength = SqrLength(value);
             if (sqrLength > maxLength * maxLength)
             {
-                return value * maxLength * DeltaMaths.InverseSqrt(sqrLength);
+                return value * maxLength * Maths.InverseSqrt(sqrLength);
             }
             return value;
         }
 
         public static float3 MoveTowards(float3 current, float3 target, float maxDelta)
         {
-            maxDelta = DeltaMaths.Max(maxDelta, 0);
+            maxDelta = Maths.Max(maxDelta, 0);
             var delta = target - current;
             var sqrDistance = SqrLength(delta);
             if (sqrDistance == 0 || sqrDistance <= maxDelta * maxDelta)
                 return target;
-            return current + delta * maxDelta * DeltaMaths.InverseSqrt(sqrDistance);
+            return current + delta * maxDelta * Maths.InverseSqrt(sqrDistance);
         }
 
         public static float3 SmoothDamp(float3 source, float3 target, ref float3 velocity, float smoothTime, float deltaTime)
         {
-            return new(DeltaMaths.SmoothDamp(source.x, target.x, ref velocity.x, smoothTime, deltaTime), DeltaMaths.SmoothDamp(source.y, target.y, ref velocity.y, smoothTime, deltaTime), DeltaMaths.SmoothDamp(source.z, target.z, ref velocity.z, smoothTime, deltaTime));
+            return new(Maths.SmoothDamp(source.x, target.x, ref velocity.x, smoothTime, deltaTime), Maths.SmoothDamp(source.y, target.y, ref velocity.y, smoothTime, deltaTime), Maths.SmoothDamp(source.z, target.z, ref velocity.z, smoothTime, deltaTime));
         }
 
         public static float3 Cross(float3 a, float3 b)

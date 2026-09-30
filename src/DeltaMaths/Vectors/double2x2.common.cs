@@ -32,7 +32,7 @@ namespace Delta
         public static bool TryInverse(double2x2 value, out double2x2 result)
         {
             var determinant = Determinant(value);
-            if (DeltaMaths.Abs(determinant) <= 1e-12) { result = default; return false; }
+            if (Maths.Abs(determinant) <= 1e-12) { result = default; return false; }
             var inverse = 1.0 / determinant;
             result = new double2x2(value.M22 * inverse, -value.M12 * inverse, -value.M21 * inverse, value.M11 * inverse);
             return true;

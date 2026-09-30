@@ -11,57 +11,57 @@ namespace Delta
 
         public static half4 Exp(half4 value)
         {
-            return new(DeltaMaths.Exp(value.x), DeltaMaths.Exp(value.y), DeltaMaths.Exp(value.z), DeltaMaths.Exp(value.w));
+            return new(Maths.Exp(value.x), Maths.Exp(value.y), Maths.Exp(value.z), Maths.Exp(value.w));
         }
 
         public static half4 Exp2(half4 value)
         {
-            return new(DeltaMaths.Exp2(value.x), DeltaMaths.Exp2(value.y), DeltaMaths.Exp2(value.z), DeltaMaths.Exp2(value.w));
+            return new(Maths.Exp2(value.x), Maths.Exp2(value.y), Maths.Exp2(value.z), Maths.Exp2(value.w));
         }
 
         public static half4 Log(half4 value)
         {
-            return new(DeltaMaths.Log(value.x), DeltaMaths.Log(value.y), DeltaMaths.Log(value.z), DeltaMaths.Log(value.w));
+            return new(Maths.Log(value.x), Maths.Log(value.y), Maths.Log(value.z), Maths.Log(value.w));
         }
 
         public static half4 Log2(half4 value)
         {
-            return new(DeltaMaths.Log2(value.x), DeltaMaths.Log2(value.y), DeltaMaths.Log2(value.z), DeltaMaths.Log2(value.w));
+            return new(Maths.Log2(value.x), Maths.Log2(value.y), Maths.Log2(value.z), Maths.Log2(value.w));
         }
 
         public static half4 Log10(half4 value)
         {
-            return new(DeltaMaths.Log10(value.x), DeltaMaths.Log10(value.y), DeltaMaths.Log10(value.z), DeltaMaths.Log10(value.w));
+            return new(Maths.Log10(value.x), Maths.Log10(value.y), Maths.Log10(value.z), Maths.Log10(value.w));
         }
 
         public static half4 Sqrt(half4 value)
         {
-            return new(DeltaMaths.Sqrt(value.x), DeltaMaths.Sqrt(value.y), DeltaMaths.Sqrt(value.z), DeltaMaths.Sqrt(value.w));
+            return new(Maths.Sqrt(value.x), Maths.Sqrt(value.y), Maths.Sqrt(value.z), Maths.Sqrt(value.w));
         }
 
         public static half4 InverseSqrt(half4 value)
         {
-            return new(DeltaMaths.InverseSqrt(value.x), DeltaMaths.InverseSqrt(value.y), DeltaMaths.InverseSqrt(value.z), DeltaMaths.InverseSqrt(value.w));
+            return new(Maths.InverseSqrt(value.x), Maths.InverseSqrt(value.y), Maths.InverseSqrt(value.z), Maths.InverseSqrt(value.w));
         }
 
         public static half4 Cbrt(half4 value)
         {
-            return new(DeltaMaths.Cbrt(value.x), DeltaMaths.Cbrt(value.y), DeltaMaths.Cbrt(value.z), DeltaMaths.Cbrt(value.w));
+            return new(Maths.Cbrt(value.x), Maths.Cbrt(value.y), Maths.Cbrt(value.z), Maths.Cbrt(value.w));
         }
 
         public static half4 Pow(half4 a, half4 b)
         {
-            return new(DeltaMaths.Pow(a.x, b.x), DeltaMaths.Pow(a.y, b.y), DeltaMaths.Pow(a.z, b.z), DeltaMaths.Pow(a.w, b.w));
+            return new(Maths.Pow(a.x, b.x), Maths.Pow(a.y, b.y), Maths.Pow(a.z, b.z), Maths.Pow(a.w, b.w));
         }
 
         public static half4 Pow(half4 a, half b)
         {
-            return new(DeltaMaths.Pow(a.x, b), DeltaMaths.Pow(a.y, b), DeltaMaths.Pow(a.z, b), DeltaMaths.Pow(a.w, b));
+            return new(Maths.Pow(a.x, b), Maths.Pow(a.y, b), Maths.Pow(a.z, b), Maths.Pow(a.w, b));
         }
 
         public static half4 Pow(half a, half4 b)
         {
-            return new(DeltaMaths.Pow(a, b.x), DeltaMaths.Pow(a, b.y), DeltaMaths.Pow(a, b.z), DeltaMaths.Pow(a, b.w));
+            return new(Maths.Pow(a, b.x), Maths.Pow(a, b.y), Maths.Pow(a, b.z), Maths.Pow(a, b.w));
         }
     }
 }

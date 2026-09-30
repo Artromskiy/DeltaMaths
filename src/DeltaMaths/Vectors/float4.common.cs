@@ -11,52 +11,52 @@ namespace Delta
 
         public static float4 Min(float4 a, float4 b)
         {
-            return new(DeltaMaths.Min(a.x, b.x), DeltaMaths.Min(a.y, b.y), DeltaMaths.Min(a.z, b.z), DeltaMaths.Min(a.w, b.w));
+            return new(Maths.Min(a.x, b.x), Maths.Min(a.y, b.y), Maths.Min(a.z, b.z), Maths.Min(a.w, b.w));
         }
 
         public static float4 Min(float4 a, float b)
         {
-            return new(DeltaMaths.Min(a.x, b), DeltaMaths.Min(a.y, b), DeltaMaths.Min(a.z, b), DeltaMaths.Min(a.w, b));
+            return new(Maths.Min(a.x, b), Maths.Min(a.y, b), Maths.Min(a.z, b), Maths.Min(a.w, b));
         }
 
         public static float4 Min(float a, float4 b)
         {
-            return new(DeltaMaths.Min(a, b.x), DeltaMaths.Min(a, b.y), DeltaMaths.Min(a, b.z), DeltaMaths.Min(a, b.w));
+            return new(Maths.Min(a, b.x), Maths.Min(a, b.y), Maths.Min(a, b.z), Maths.Min(a, b.w));
         }
 
         public static float4 Max(float4 a, float4 b)
         {
-            return new(DeltaMaths.Max(a.x, b.x), DeltaMaths.Max(a.y, b.y), DeltaMaths.Max(a.z, b.z), DeltaMaths.Max(a.w, b.w));
+            return new(Maths.Max(a.x, b.x), Maths.Max(a.y, b.y), Maths.Max(a.z, b.z), Maths.Max(a.w, b.w));
         }
 
         public static float4 Max(float4 a, float b)
         {
-            return new(DeltaMaths.Max(a.x, b), DeltaMaths.Max(a.y, b), DeltaMaths.Max(a.z, b), DeltaMaths.Max(a.w, b));
+            return new(Maths.Max(a.x, b), Maths.Max(a.y, b), Maths.Max(a.z, b), Maths.Max(a.w, b));
         }
 
         public static float4 Max(float a, float4 b)
         {
-            return new(DeltaMaths.Max(a, b.x), DeltaMaths.Max(a, b.y), DeltaMaths.Max(a, b.z), DeltaMaths.Max(a, b.w));
+            return new(Maths.Max(a, b.x), Maths.Max(a, b.y), Maths.Max(a, b.z), Maths.Max(a, b.w));
         }
 
         public static float4 Clamp(float4 value, float min, float max)
         {
-            return new(DeltaMaths.Clamp(value.x, min, max), DeltaMaths.Clamp(value.y, min, max), DeltaMaths.Clamp(value.z, min, max), DeltaMaths.Clamp(value.w, min, max));
+            return new(Maths.Clamp(value.x, min, max), Maths.Clamp(value.y, min, max), Maths.Clamp(value.z, min, max), Maths.Clamp(value.w, min, max));
         }
 
         public static float4 Clamp(float4 value, float4 min, float4 max)
         {
-            return new(DeltaMaths.Clamp(value.x, min.x, max.x), DeltaMaths.Clamp(value.y, min.y, max.y), DeltaMaths.Clamp(value.z, min.z, max.z), DeltaMaths.Clamp(value.w, min.w, max.w));
+            return new(Maths.Clamp(value.x, min.x, max.x), Maths.Clamp(value.y, min.y, max.y), Maths.Clamp(value.z, min.z, max.z), Maths.Clamp(value.w, min.w, max.w));
         }
 
         public static float4 Abs(float4 value)
         {
-            return new(DeltaMaths.Abs(value.x), DeltaMaths.Abs(value.y), DeltaMaths.Abs(value.z), DeltaMaths.Abs(value.w));
+            return new(Maths.Abs(value.x), Maths.Abs(value.y), Maths.Abs(value.z), Maths.Abs(value.w));
         }
 
         public static float4 Sign(float4 value)
         {
-            return new(DeltaMaths.Sign(value.x), DeltaMaths.Sign(value.y), DeltaMaths.Sign(value.z), DeltaMaths.Sign(value.w));
+            return new(Maths.Sign(value.x), Maths.Sign(value.y), Maths.Sign(value.z), Maths.Sign(value.w));
         }
 
         public static float Sum(float4 value)
@@ -66,100 +66,100 @@ namespace Delta
 
         public static float4 Lerp(float4 a, float4 b, float t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t), DeltaMaths.Lerp(a.y, b.y, t), DeltaMaths.Lerp(a.z, b.z, t), DeltaMaths.Lerp(a.w, b.w, t));
+            return new(Maths.Lerp(a.x, b.x, t), Maths.Lerp(a.y, b.y, t), Maths.Lerp(a.z, b.z, t), Maths.Lerp(a.w, b.w, t));
         }
 
         public static float4 Lerp(float4 a, float4 b, float4 t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t.x), DeltaMaths.Lerp(a.y, b.y, t.y), DeltaMaths.Lerp(a.z, b.z, t.z), DeltaMaths.Lerp(a.w, b.w, t.w));
+            return new(Maths.Lerp(a.x, b.x, t.x), Maths.Lerp(a.y, b.y, t.y), Maths.Lerp(a.z, b.z, t.z), Maths.Lerp(a.w, b.w, t.w));
         }
 
         public static float4 InvLerp(float4 edge0, float4 edge1, float4 value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value.x), DeltaMaths.InvLerp(edge0.y, edge1.y, value.y), DeltaMaths.InvLerp(edge0.z, edge1.z, value.z), DeltaMaths.InvLerp(edge0.w, edge1.w, value.w));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value.x), Maths.InvLerp(edge0.y, edge1.y, value.y), Maths.InvLerp(edge0.z, edge1.z, value.z), Maths.InvLerp(edge0.w, edge1.w, value.w));
         }
 
         public static float4 InvLerp(float4 edge0, float4 edge1, float value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value), DeltaMaths.InvLerp(edge0.y, edge1.y, value), DeltaMaths.InvLerp(edge0.z, edge1.z, value), DeltaMaths.InvLerp(edge0.w, edge1.w, value));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value), Maths.InvLerp(edge0.y, edge1.y, value), Maths.InvLerp(edge0.z, edge1.z, value), Maths.InvLerp(edge0.w, edge1.w, value));
         }
 
         public static float4 Smoothstep(float4 edge0, float4 edge1, float4 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0.x, edge1.x, value.x), DeltaMaths.Smoothstep(edge0.y, edge1.y, value.y), DeltaMaths.Smoothstep(edge0.z, edge1.z, value.z), DeltaMaths.Smoothstep(edge0.w, edge1.w, value.w));
+            return new(Maths.Smoothstep(edge0.x, edge1.x, value.x), Maths.Smoothstep(edge0.y, edge1.y, value.y), Maths.Smoothstep(edge0.z, edge1.z, value.z), Maths.Smoothstep(edge0.w, edge1.w, value.w));
         }
 
         public static float4 Smoothstep(float edge0, float edge1, float4 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0, edge1, value.x), DeltaMaths.Smoothstep(edge0, edge1, value.y), DeltaMaths.Smoothstep(edge0, edge1, value.z), DeltaMaths.Smoothstep(edge0, edge1, value.w));
+            return new(Maths.Smoothstep(edge0, edge1, value.x), Maths.Smoothstep(edge0, edge1, value.y), Maths.Smoothstep(edge0, edge1, value.z), Maths.Smoothstep(edge0, edge1, value.w));
         }
 
         public static float4 Step(float4 edge, float4 value)
         {
-            return new(DeltaMaths.Step(edge.x, value.x), DeltaMaths.Step(edge.y, value.y), DeltaMaths.Step(edge.z, value.z), DeltaMaths.Step(edge.w, value.w));
+            return new(Maths.Step(edge.x, value.x), Maths.Step(edge.y, value.y), Maths.Step(edge.z, value.z), Maths.Step(edge.w, value.w));
         }
 
         public static float4 Step(float edge, float4 value)
         {
-            return new(DeltaMaths.Step(edge, value.x), DeltaMaths.Step(edge, value.y), DeltaMaths.Step(edge, value.z), DeltaMaths.Step(edge, value.w));
+            return new(Maths.Step(edge, value.x), Maths.Step(edge, value.y), Maths.Step(edge, value.z), Maths.Step(edge, value.w));
         }
 
         public static float4 Saturate(float4 value)
         {
-            return new(DeltaMaths.Saturate(value.x), DeltaMaths.Saturate(value.y), DeltaMaths.Saturate(value.z), DeltaMaths.Saturate(value.w));
+            return new(Maths.Saturate(value.x), Maths.Saturate(value.y), Maths.Saturate(value.z), Maths.Saturate(value.w));
         }
 
         public static float4 Fma(float4 a, float4 b, float4 c)
         {
-            return new(DeltaMaths.Fma(a.x, b.x, c.x), DeltaMaths.Fma(a.y, b.y, c.y), DeltaMaths.Fma(a.z, b.z, c.z), DeltaMaths.Fma(a.w, b.w, c.w));
+            return new(Maths.Fma(a.x, b.x, c.x), Maths.Fma(a.y, b.y, c.y), Maths.Fma(a.z, b.z, c.z), Maths.Fma(a.w, b.w, c.w));
         }
 
         public static float4 Remap(float4 value, float4 sourceFrom, float4 sourceTo, float4 targetFrom, float4 targetTo)
         {
-            return new(DeltaMaths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), DeltaMaths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y), DeltaMaths.Remap(value.z, sourceFrom.z, sourceTo.z, targetFrom.z, targetTo.z), DeltaMaths.Remap(value.w, sourceFrom.w, sourceTo.w, targetFrom.w, targetTo.w));
+            return new(Maths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), Maths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y), Maths.Remap(value.z, sourceFrom.z, sourceTo.z, targetFrom.z, targetTo.z), Maths.Remap(value.w, sourceFrom.w, sourceTo.w, targetFrom.w, targetTo.w));
         }
 
         public static float4 Mod(float4 x, float4 y)
         {
-            return new(DeltaMaths.Mod(x.x, y.x), DeltaMaths.Mod(x.y, y.y), DeltaMaths.Mod(x.z, y.z), DeltaMaths.Mod(x.w, y.w));
+            return new(Maths.Mod(x.x, y.x), Maths.Mod(x.y, y.y), Maths.Mod(x.z, y.z), Maths.Mod(x.w, y.w));
         }
 
         public static float4 Mod(float4 x, float y)
         {
-            return new(DeltaMaths.Mod(x.x, y), DeltaMaths.Mod(x.y, y), DeltaMaths.Mod(x.z, y), DeltaMaths.Mod(x.w, y));
+            return new(Maths.Mod(x.x, y), Maths.Mod(x.y, y), Maths.Mod(x.z, y), Maths.Mod(x.w, y));
         }
 
         public static float4 Modf(float4 value, out float4 integerPart)
         {
-            var fractionalx = DeltaMaths.Modf(value.x, out var integerx);
-            var fractionaly = DeltaMaths.Modf(value.y, out var integery);
-            var fractionalz = DeltaMaths.Modf(value.z, out var integerz);
-            var fractionalw = DeltaMaths.Modf(value.w, out var integerw);
+            var fractionalx = Maths.Modf(value.x, out var integerx);
+            var fractionaly = Maths.Modf(value.y, out var integery);
+            var fractionalz = Maths.Modf(value.z, out var integerz);
+            var fractionalw = Maths.Modf(value.w, out var integerw);
             integerPart = new(integerx, integery, integerz, integerw);
             return new(fractionalx, fractionaly, fractionalz, fractionalw);
         }
 
         public static float4 Frexp(float4 value, out int4 exponent)
         {
-            var mantissax = DeltaMaths.Frexp(value.x, out var exponentx);
-            var mantissay = DeltaMaths.Frexp(value.y, out var exponenty);
-            var mantissaz = DeltaMaths.Frexp(value.z, out var exponentz);
-            var mantissaw = DeltaMaths.Frexp(value.w, out var exponentw);
+            var mantissax = Maths.Frexp(value.x, out var exponentx);
+            var mantissay = Maths.Frexp(value.y, out var exponenty);
+            var mantissaz = Maths.Frexp(value.z, out var exponentz);
+            var mantissaw = Maths.Frexp(value.w, out var exponentw);
             exponent = new(exponentx, exponenty, exponentz, exponentw);
             return new(mantissax, mantissay, mantissaz, mantissaw);
         }
 
         public static float4 Ldexp(float4 value, int4 exponent)
         {
-            return new(DeltaMaths.Ldexp(value.x, exponent.x), DeltaMaths.Ldexp(value.y, exponent.y), DeltaMaths.Ldexp(value.z, exponent.z), DeltaMaths.Ldexp(value.w, exponent.w));
+            return new(Maths.Ldexp(value.x, exponent.x), Maths.Ldexp(value.y, exponent.y), Maths.Ldexp(value.z, exponent.z), Maths.Ldexp(value.w, exponent.w));
         }
 
         public static uint PackUnorm4x8(float4 value)
         {
-            var x = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.x, 0f, 1f) * 255f);
-            var y = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.y, 0f, 1f) * 255f);
-            var z = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.z, 0f, 1f) * 255f);
-            var w = (uint)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.w, 0f, 1f) * 255f);
+            var x = (uint)Maths.RoundEven(Maths.Clamp(value.x, 0f, 1f) * 255f);
+            var y = (uint)Maths.RoundEven(Maths.Clamp(value.y, 0f, 1f) * 255f);
+            var z = (uint)Maths.RoundEven(Maths.Clamp(value.z, 0f, 1f) * 255f);
+            var w = (uint)Maths.RoundEven(Maths.Clamp(value.w, 0f, 1f) * 255f);
             return x | (y << 8) | (z << 16) | (w << 24);
         }
 
@@ -170,10 +170,10 @@ namespace Delta
 
         public static uint PackSnorm4x8(float4 value)
         {
-            var x = unchecked((uint)(byte)(sbyte)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.x, -1f, 1f) * 127f));
-            var y = unchecked((uint)(byte)(sbyte)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.y, -1f, 1f) * 127f));
-            var z = unchecked((uint)(byte)(sbyte)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.z, -1f, 1f) * 127f));
-            var w = unchecked((uint)(byte)(sbyte)DeltaMaths.RoundEven(DeltaMaths.Clamp(value.w, -1f, 1f) * 127f));
+            var x = unchecked((uint)(byte)(sbyte)Maths.RoundEven(Maths.Clamp(value.x, -1f, 1f) * 127f));
+            var y = unchecked((uint)(byte)(sbyte)Maths.RoundEven(Maths.Clamp(value.y, -1f, 1f) * 127f));
+            var z = unchecked((uint)(byte)(sbyte)Maths.RoundEven(Maths.Clamp(value.z, -1f, 1f) * 127f));
+            var w = unchecked((uint)(byte)(sbyte)Maths.RoundEven(Maths.Clamp(value.w, -1f, 1f) * 127f));
             return x | (y << 8) | (z << 16) | (w << 24);
         }
 
@@ -184,70 +184,70 @@ namespace Delta
             var z = unchecked((sbyte)(value >> 16));
             var w = unchecked((sbyte)(value >> 24));
             return new(
-                DeltaMaths.Clamp(x / 127f, -1f, 1f),
-                DeltaMaths.Clamp(y / 127f, -1f, 1f),
-                DeltaMaths.Clamp(z / 127f, -1f, 1f),
-                DeltaMaths.Clamp(w / 127f, -1f, 1f));
+                Maths.Clamp(x / 127f, -1f, 1f),
+                Maths.Clamp(y / 127f, -1f, 1f),
+                Maths.Clamp(z / 127f, -1f, 1f),
+                Maths.Clamp(w / 127f, -1f, 1f));
         }
 
         public static int4 FloatBitsToInt(float4 value)
         {
-            return new(DeltaMaths.FloatBitsToInt(value.x), DeltaMaths.FloatBitsToInt(value.y), DeltaMaths.FloatBitsToInt(value.z), DeltaMaths.FloatBitsToInt(value.w));
+            return new(Maths.FloatBitsToInt(value.x), Maths.FloatBitsToInt(value.y), Maths.FloatBitsToInt(value.z), Maths.FloatBitsToInt(value.w));
         }
 
         public static uint4 FloatBitsToUint(float4 value)
         {
-            return new(DeltaMaths.FloatBitsToUint(value.x), DeltaMaths.FloatBitsToUint(value.y), DeltaMaths.FloatBitsToUint(value.z), DeltaMaths.FloatBitsToUint(value.w));
+            return new(Maths.FloatBitsToUint(value.x), Maths.FloatBitsToUint(value.y), Maths.FloatBitsToUint(value.z), Maths.FloatBitsToUint(value.w));
         }
 
         public static float4 IntBitsToFloat(int4 value)
         {
-            return new(DeltaMaths.IntBitsToFloat(value.x), DeltaMaths.IntBitsToFloat(value.y), DeltaMaths.IntBitsToFloat(value.z), DeltaMaths.IntBitsToFloat(value.w));
+            return new(Maths.IntBitsToFloat(value.x), Maths.IntBitsToFloat(value.y), Maths.IntBitsToFloat(value.z), Maths.IntBitsToFloat(value.w));
         }
 
         public static float4 UintBitsToFloat(uint4 value)
         {
-            return new(DeltaMaths.UintBitsToFloat(value.x), DeltaMaths.UintBitsToFloat(value.y), DeltaMaths.UintBitsToFloat(value.z), DeltaMaths.UintBitsToFloat(value.w));
+            return new(Maths.UintBitsToFloat(value.x), Maths.UintBitsToFloat(value.y), Maths.UintBitsToFloat(value.z), Maths.UintBitsToFloat(value.w));
         }
 
         public static float4 Floor(float4 value)
         {
-            return new(DeltaMaths.Floor(value.x), DeltaMaths.Floor(value.y), DeltaMaths.Floor(value.z), DeltaMaths.Floor(value.w));
+            return new(Maths.Floor(value.x), Maths.Floor(value.y), Maths.Floor(value.z), Maths.Floor(value.w));
         }
 
         public static float4 Ceil(float4 value)
         {
-            return new(DeltaMaths.Ceil(value.x), DeltaMaths.Ceil(value.y), DeltaMaths.Ceil(value.z), DeltaMaths.Ceil(value.w));
+            return new(Maths.Ceil(value.x), Maths.Ceil(value.y), Maths.Ceil(value.z), Maths.Ceil(value.w));
         }
 
         public static float4 Round(float4 value)
         {
-            return new(DeltaMaths.Round(value.x), DeltaMaths.Round(value.y), DeltaMaths.Round(value.z), DeltaMaths.Round(value.w));
+            return new(Maths.Round(value.x), Maths.Round(value.y), Maths.Round(value.z), Maths.Round(value.w));
         }
 
         public static float4 RoundEven(float4 value)
         {
-            return new(DeltaMaths.RoundEven(value.x), DeltaMaths.RoundEven(value.y), DeltaMaths.RoundEven(value.z), DeltaMaths.RoundEven(value.w));
+            return new(Maths.RoundEven(value.x), Maths.RoundEven(value.y), Maths.RoundEven(value.z), Maths.RoundEven(value.w));
         }
 
         public static float4 Truncate(float4 value)
         {
-            return new(DeltaMaths.Truncate(value.x), DeltaMaths.Truncate(value.y), DeltaMaths.Truncate(value.z), DeltaMaths.Truncate(value.w));
+            return new(Maths.Truncate(value.x), Maths.Truncate(value.y), Maths.Truncate(value.z), Maths.Truncate(value.w));
         }
 
         public static float4 Fract(float4 value)
         {
-            return new(DeltaMaths.Fract(value.x), DeltaMaths.Fract(value.y), DeltaMaths.Fract(value.z), DeltaMaths.Fract(value.w));
+            return new(Maths.Fract(value.x), Maths.Fract(value.y), Maths.Fract(value.z), Maths.Fract(value.w));
         }
 
         public static float4 Radians(float4 value)
         {
-            return new(DeltaMaths.Radians(value.x), DeltaMaths.Radians(value.y), DeltaMaths.Radians(value.z), DeltaMaths.Radians(value.w));
+            return new(Maths.Radians(value.x), Maths.Radians(value.y), Maths.Radians(value.z), Maths.Radians(value.w));
         }
 
         public static float4 Degrees(float4 value)
         {
-            return new(DeltaMaths.Degrees(value.x), DeltaMaths.Degrees(value.y), DeltaMaths.Degrees(value.z), DeltaMaths.Degrees(value.w));
+            return new(Maths.Degrees(value.x), Maths.Degrees(value.y), Maths.Degrees(value.z), Maths.Degrees(value.w));
         }
     }
 }

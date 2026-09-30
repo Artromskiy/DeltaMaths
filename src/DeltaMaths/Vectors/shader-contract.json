@@ -165300,996 +165300,6 @@
       "requiredCapability": "vector"
     },
     {
-      "identity": "maths.abs(float):float",
-      "typeClrName": "maths",
-      "clrName": "abs",
-      "mathsName": "abs",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "abs",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.abs(double):double",
-      "typeClrName": "maths",
-      "clrName": "abs",
-      "mathsName": "abs",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "abs",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.asin(float):float",
-      "typeClrName": "maths",
-      "clrName": "asin",
-      "mathsName": "asin",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "asin",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.asin(double):double",
-      "typeClrName": "maths",
-      "clrName": "asin",
-      "mathsName": "asin",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_asin",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.min(float,float):float",
-      "typeClrName": "maths",
-      "clrName": "min",
-      "mathsName": "min",
-      "parameterClrNames": [
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "min",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.min(double,double):double",
-      "typeClrName": "maths",
-      "clrName": "min",
-      "mathsName": "min",
-      "parameterClrNames": [
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "min",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.max(float,float):float",
-      "typeClrName": "maths",
-      "clrName": "max",
-      "mathsName": "max",
-      "parameterClrNames": [
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "max",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.max(double,double):double",
-      "typeClrName": "maths",
-      "clrName": "max",
-      "mathsName": "max",
-      "parameterClrNames": [
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "max",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.clamp(float,float,float):float",
-      "typeClrName": "maths",
-      "clrName": "clamp",
-      "mathsName": "clamp",
-      "parameterClrNames": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "clamp",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.clamp(double,double,double):double",
-      "typeClrName": "maths",
-      "clrName": "clamp",
-      "mathsName": "clamp",
-      "parameterClrNames": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "clamp",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.floor(float):float",
-      "typeClrName": "maths",
-      "clrName": "floor",
-      "mathsName": "floor",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "floor",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.floor(double):double",
-      "typeClrName": "maths",
-      "clrName": "floor",
-      "mathsName": "floor",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "floor",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.ceil(float):float",
-      "typeClrName": "maths",
-      "clrName": "ceil",
-      "mathsName": "ceil",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "ceil",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.ceil(double):double",
-      "typeClrName": "maths",
-      "clrName": "ceil",
-      "mathsName": "ceil",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "ceil",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.sqrt(float):float",
-      "typeClrName": "maths",
-      "clrName": "sqrt",
-      "mathsName": "sqrt",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "sqrt",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.sqrt(double):double",
-      "typeClrName": "maths",
-      "clrName": "sqrt",
-      "mathsName": "sqrt",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "sqrt",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.acos(float):float",
-      "typeClrName": "maths",
-      "clrName": "acos",
-      "mathsName": "acos",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "acos",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.acos(double):double",
-      "typeClrName": "maths",
-      "clrName": "acos",
-      "mathsName": "acos",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_acos",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.sin(float):float",
-      "typeClrName": "maths",
-      "clrName": "sin",
-      "mathsName": "sin",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "sin",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.sin(double):double",
-      "typeClrName": "maths",
-      "clrName": "sin",
-      "mathsName": "sin",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_sin",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.atan2(float,float):float",
-      "typeClrName": "maths",
-      "clrName": "atan2",
-      "mathsName": "atan2",
-      "parameterClrNames": [
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "atan",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.atan2(double,double):double",
-      "typeClrName": "maths",
-      "clrName": "atan2",
-      "mathsName": "atan2",
-      "parameterClrNames": [
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_atan2",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.cos(float):float",
-      "typeClrName": "maths",
-      "clrName": "cos",
-      "mathsName": "cos",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "cos",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.cos(double):double",
-      "typeClrName": "maths",
-      "clrName": "cos",
-      "mathsName": "cos",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_cos",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.tan(float):float",
-      "typeClrName": "maths",
-      "clrName": "tan",
-      "mathsName": "tan",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "tan",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.tan(double):double",
-      "typeClrName": "maths",
-      "clrName": "tan",
-      "mathsName": "tan",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_tan",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.radians(float):float",
-      "typeClrName": "maths",
-      "clrName": "radians",
-      "mathsName": "radians",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "radians",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.radians(double):double",
-      "typeClrName": "maths",
-      "clrName": "radians",
-      "mathsName": "radians",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "delta_d_radians",
-      "mapping": "Helper",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.fma(float,float,float):float",
-      "typeClrName": "maths",
-      "clrName": "fma",
-      "mathsName": "fma",
-      "parameterClrNames": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "fma",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.fma(double,double,double):double",
-      "typeClrName": "maths",
-      "clrName": "fma",
-      "mathsName": "fma",
-      "parameterClrNames": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "fma",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.round(float):float",
-      "typeClrName": "maths",
-      "clrName": "round",
-      "mathsName": "round",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "roundEven",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.round(double):double",
-      "typeClrName": "maths",
-      "clrName": "round",
-      "mathsName": "round",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "roundEven",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.roundEven(float):float",
-      "typeClrName": "maths",
-      "clrName": "roundEven",
-      "mathsName": "roundEven",
-      "parameterClrNames": [
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "roundEven",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.roundEven(double):double",
-      "typeClrName": "maths",
-      "clrName": "roundEven",
-      "mathsName": "roundEven",
-      "parameterClrNames": [
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double"
-      ],
-      "parameterModifiers": [
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "roundEven",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
-      "identity": "maths.smoothstep(float,float,float):float",
-      "typeClrName": "maths",
-      "clrName": "smoothstep",
-      "mathsName": "smoothstep",
-      "parameterClrNames": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterGlslTypes": [
-        "float",
-        "float",
-        "float"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "float",
-      "returnGlslType": "float",
-      "glslName": "smoothstep",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "scalar"
-    },
-    {
-      "identity": "maths.smoothstep(double,double,double):double",
-      "typeClrName": "maths",
-      "clrName": "smoothstep",
-      "mathsName": "smoothstep",
-      "parameterClrNames": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterGlslTypes": [
-        "double",
-        "double",
-        "double"
-      ],
-      "parameterModifiers": [
-        "none",
-        "none",
-        "none"
-      ],
-      "returnClrName": "double",
-      "returnGlslType": "double",
-      "glslName": "smoothstep",
-      "mapping": "Builtin",
-      "shaderZone": "DeltaMaths",
-      "stages": [
-        "vertex",
-        "fragment",
-        "compute"
-      ],
-      "requiredCapability": "float64"
-    },
-    {
       "identity": "maths.step(float,float):float",
       "typeClrName": "maths",
       "clrName": "step",
@@ -167284,6 +166294,64 @@
       "requiredCapability": "scalar"
     },
     {
+      "identity": "maths.smoothstep(float,float,float):float",
+      "typeClrName": "maths",
+      "clrName": "smoothstep",
+      "mathsName": "smoothstep",
+      "parameterClrNames": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "smoothstep",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.radians(float):float",
+      "typeClrName": "maths",
+      "clrName": "radians",
+      "mathsName": "radians",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "radians",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
       "identity": "maths.degrees(float):float",
       "typeClrName": "maths",
       "clrName": "degrees",
@@ -167300,6 +166368,64 @@
       "returnClrName": "float",
       "returnGlslType": "float",
       "glslName": "degrees",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.fma(float,float,float):float",
+      "typeClrName": "maths",
+      "clrName": "fma",
+      "mathsName": "fma",
+      "parameterClrNames": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "fma",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.roundEven(float):float",
+      "typeClrName": "maths",
+      "clrName": "roundEven",
+      "mathsName": "roundEven",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "roundEven",
       "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167449,6 +166575,38 @@
       "requiredCapability": "float64"
     },
     {
+      "identity": "maths.smoothstep(double,double,double):double",
+      "typeClrName": "maths",
+      "clrName": "smoothstep",
+      "mathsName": "smoothstep",
+      "parameterClrNames": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "smoothstep",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
       "identity": "maths.degrees(double):double",
       "typeClrName": "maths",
       "clrName": "degrees",
@@ -167466,6 +166624,90 @@
       "returnGlslType": "double",
       "glslName": "delta_d_degrees",
       "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.radians(double):double",
+      "typeClrName": "maths",
+      "clrName": "radians",
+      "mathsName": "radians",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_radians",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.fma(double,double,double):double",
+      "typeClrName": "maths",
+      "clrName": "fma",
+      "mathsName": "fma",
+      "parameterClrNames": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "fma",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.roundEven(double):double",
+      "typeClrName": "maths",
+      "clrName": "roundEven",
+      "mathsName": "roundEven",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "roundEven",
+      "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
         "vertex",
@@ -167553,6 +166795,58 @@
       "requiredCapability": "float64"
     },
     {
+      "identity": "maths.abs(float):float",
+      "typeClrName": "maths",
+      "clrName": "abs",
+      "mathsName": "abs",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "abs",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.acos(float):float",
+      "typeClrName": "maths",
+      "clrName": "acos",
+      "mathsName": "acos",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "acos",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
       "identity": "maths.acosh(float):float",
       "typeClrName": "maths",
       "clrName": "acosh",
@@ -167569,6 +166863,32 @@
       "returnClrName": "float",
       "returnGlslType": "float",
       "glslName": "acosh",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.asin(float):float",
+      "typeClrName": "maths",
+      "clrName": "asin",
+      "mathsName": "asin",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "asin",
       "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167631,6 +166951,35 @@
       "requiredCapability": "scalar"
     },
     {
+      "identity": "maths.atan2(float,float):float",
+      "typeClrName": "maths",
+      "clrName": "atan2",
+      "mathsName": "atan2",
+      "parameterClrNames": [
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "atan",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
       "identity": "maths.atanh(float):float",
       "typeClrName": "maths",
       "clrName": "atanh",
@@ -167647,6 +166996,90 @@
       "returnClrName": "float",
       "returnGlslType": "float",
       "glslName": "atanh",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.ceil(float):float",
+      "typeClrName": "maths",
+      "clrName": "ceil",
+      "mathsName": "ceil",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "ceil",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.clamp(float,float,float):float",
+      "typeClrName": "maths",
+      "clrName": "clamp",
+      "mathsName": "clamp",
+      "parameterClrNames": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "clamp",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.cos(float):float",
+      "typeClrName": "maths",
+      "clrName": "cos",
+      "mathsName": "cos",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "cos",
       "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167709,6 +167142,32 @@
       "requiredCapability": "scalar"
     },
     {
+      "identity": "maths.floor(float):float",
+      "typeClrName": "maths",
+      "clrName": "floor",
+      "mathsName": "floor",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "floor",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
       "identity": "maths.log(float):float",
       "typeClrName": "maths",
       "clrName": "log",
@@ -167725,6 +167184,64 @@
       "returnClrName": "float",
       "returnGlslType": "float",
       "glslName": "log",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.max(float,float):float",
+      "typeClrName": "maths",
+      "clrName": "max",
+      "mathsName": "max",
+      "parameterClrNames": [
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "max",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.min(float,float):float",
+      "typeClrName": "maths",
+      "clrName": "min",
+      "mathsName": "min",
+      "parameterClrNames": [
+        "float",
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float",
+        "float"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "min",
       "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167764,6 +167281,58 @@
       "requiredCapability": "scalar"
     },
     {
+      "identity": "maths.round(float):float",
+      "typeClrName": "maths",
+      "clrName": "round",
+      "mathsName": "round",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "roundEven",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.sin(float):float",
+      "typeClrName": "maths",
+      "clrName": "sin",
+      "mathsName": "sin",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "sin",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
       "identity": "maths.sinh(float):float",
       "typeClrName": "maths",
       "clrName": "sinh",
@@ -167780,6 +167349,58 @@
       "returnClrName": "float",
       "returnGlslType": "float",
       "glslName": "sinh",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.sqrt(float):float",
+      "typeClrName": "maths",
+      "clrName": "sqrt",
+      "mathsName": "sqrt",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "sqrt",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "scalar"
+    },
+    {
+      "identity": "maths.tan(float):float",
+      "typeClrName": "maths",
+      "clrName": "tan",
+      "mathsName": "tan",
+      "parameterClrNames": [
+        "float"
+      ],
+      "parameterGlslTypes": [
+        "float"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "float",
+      "returnGlslType": "float",
+      "glslName": "tan",
       "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167842,6 +167463,58 @@
       "requiredCapability": "scalar"
     },
     {
+      "identity": "maths.abs(double):double",
+      "typeClrName": "maths",
+      "clrName": "abs",
+      "mathsName": "abs",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "abs",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.acos(double):double",
+      "typeClrName": "maths",
+      "clrName": "acos",
+      "mathsName": "acos",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_acos",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
       "identity": "maths.acosh(double):double",
       "typeClrName": "maths",
       "clrName": "acosh",
@@ -167858,6 +167531,32 @@
       "returnClrName": "double",
       "returnGlslType": "double",
       "glslName": "delta_d_acosh",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.asin(double):double",
+      "typeClrName": "maths",
+      "clrName": "asin",
+      "mathsName": "asin",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_asin",
       "mapping": "Helper",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167920,6 +167619,35 @@
       "requiredCapability": "float64"
     },
     {
+      "identity": "maths.atan2(double,double):double",
+      "typeClrName": "maths",
+      "clrName": "atan2",
+      "mathsName": "atan2",
+      "parameterClrNames": [
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_atan2",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
       "identity": "maths.atanh(double):double",
       "typeClrName": "maths",
       "clrName": "atanh",
@@ -167936,6 +167664,90 @@
       "returnClrName": "double",
       "returnGlslType": "double",
       "glslName": "delta_d_atanh",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.ceil(double):double",
+      "typeClrName": "maths",
+      "clrName": "ceil",
+      "mathsName": "ceil",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "ceil",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.clamp(double,double,double):double",
+      "typeClrName": "maths",
+      "clrName": "clamp",
+      "mathsName": "clamp",
+      "parameterClrNames": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "clamp",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.cos(double):double",
+      "typeClrName": "maths",
+      "clrName": "cos",
+      "mathsName": "cos",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_cos",
       "mapping": "Helper",
       "shaderZone": "DeltaMaths",
       "stages": [
@@ -167998,6 +167810,32 @@
       "requiredCapability": "float64"
     },
     {
+      "identity": "maths.floor(double):double",
+      "typeClrName": "maths",
+      "clrName": "floor",
+      "mathsName": "floor",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "floor",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
       "identity": "maths.log(double):double",
       "typeClrName": "maths",
       "clrName": "log",
@@ -168015,6 +167853,64 @@
       "returnGlslType": "double",
       "glslName": "delta_d_log",
       "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.max(double,double):double",
+      "typeClrName": "maths",
+      "clrName": "max",
+      "mathsName": "max",
+      "parameterClrNames": [
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "max",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.min(double,double):double",
+      "typeClrName": "maths",
+      "clrName": "min",
+      "mathsName": "min",
+      "parameterClrNames": [
+        "double",
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double",
+        "double"
+      ],
+      "parameterModifiers": [
+        "none",
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "min",
+      "mapping": "Builtin",
       "shaderZone": "DeltaMaths",
       "stages": [
         "vertex",
@@ -168053,6 +167949,58 @@
       "requiredCapability": "float64"
     },
     {
+      "identity": "maths.round(double):double",
+      "typeClrName": "maths",
+      "clrName": "round",
+      "mathsName": "round",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "roundEven",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.sin(double):double",
+      "typeClrName": "maths",
+      "clrName": "sin",
+      "mathsName": "sin",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_sin",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
       "identity": "maths.sinh(double):double",
       "typeClrName": "maths",
       "clrName": "sinh",
@@ -168069,6 +168017,58 @@
       "returnClrName": "double",
       "returnGlslType": "double",
       "glslName": "delta_d_sinh",
+      "mapping": "Helper",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.sqrt(double):double",
+      "typeClrName": "maths",
+      "clrName": "sqrt",
+      "mathsName": "sqrt",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "sqrt",
+      "mapping": "Builtin",
+      "shaderZone": "DeltaMaths",
+      "stages": [
+        "vertex",
+        "fragment",
+        "compute"
+      ],
+      "requiredCapability": "float64"
+    },
+    {
+      "identity": "maths.tan(double):double",
+      "typeClrName": "maths",
+      "clrName": "tan",
+      "mathsName": "tan",
+      "parameterClrNames": [
+        "double"
+      ],
+      "parameterGlslTypes": [
+        "double"
+      ],
+      "parameterModifiers": [
+        "none"
+      ],
+      "returnClrName": "double",
+      "returnGlslType": "double",
+      "glslName": "delta_d_tan",
       "mapping": "Helper",
       "shaderZone": "DeltaMaths",
       "stages": [

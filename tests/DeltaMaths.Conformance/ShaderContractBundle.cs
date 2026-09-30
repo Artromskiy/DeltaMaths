@@ -151,7 +151,7 @@ internal static class ShaderContractBundleConformance
         var directory = new DirectoryInfo(AppContext.BaseDirectory);
         while (directory is not null)
         {
-            var projectPath = Path.Combine(directory.FullName, "tests", "DeltaMaths.Conformance", BundleFileName);
+            var projectPath = Path.Combine(directory.FullName, "tests", "Maths.Conformance", BundleFileName);
             if (File.Exists(projectPath))
             {
                 return Deserialize(projectPath);

@@ -3,7 +3,7 @@ using System.Runtime.CompilerServices;
 
 namespace Delta
 {
-    public static partial class DeltaMaths
+    public static partial class Maths
     {
         [MethodImpl(MethodImplOptions.AggressiveInlining)]
         public static float Lerp(float edge0, float edge1, float value) => edge0 + ((edge1 - edge0) * value);

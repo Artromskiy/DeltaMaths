@@ -41,7 +41,7 @@ namespace Delta
             var c32 = value.M12 * value.M31 - value.M11 * value.M32;
             var c33 = value.M11 * value.M22 - value.M12 * value.M21;
             var determinant = value.M11 * c11 + value.M12 * c12 + value.M13 * c13;
-            if (DeltaMaths.Abs(determinant) <= 1e-8f) { result = default; return false; }
+            if (Maths.Abs(determinant) <= 1e-8f) { result = default; return false; }
             var inverse = 1f / determinant;
             result = new float3x3(c11 * inverse, c21 * inverse, c31 * inverse, c12 * inverse, c22 * inverse, c32 * inverse, c13 * inverse, c23 * inverse, c33 * inverse);
             return true;

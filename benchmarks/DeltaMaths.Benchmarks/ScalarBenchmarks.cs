@@ -41,7 +41,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Sin(_values[i]);
+            sum += Maths.Sin(_values[i]);
         }
 
         return sum;
@@ -54,7 +54,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Cos(_values[i]);
+            sum += Maths.Cos(_values[i]);
         }
 
         return sum;
@@ -67,7 +67,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Sqrt(_positiveValues[i]);
+            sum += Maths.Sqrt(_positiveValues[i]);
         }
 
         return sum;
@@ -80,7 +80,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.InverseSqrt(_positiveValues[i]);
+            sum += Maths.InverseSqrt(_positiveValues[i]);
         }
 
         return sum;
@@ -93,7 +93,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Lerp(_values[i], _otherValues[i], 0.35f);
+            sum += Maths.Lerp(_values[i], _otherValues[i], 0.35f);
         }
 
         return sum;
@@ -106,7 +106,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Clamp(_values[i], -0.25f, 0.25f);
+            sum += Maths.Clamp(_values[i], -0.25f, 0.25f);
         }
 
         return sum;
@@ -119,7 +119,7 @@ public class ScalarBenchmarks
         var sum = 0f;
         for (var i = 0; i < Count; i++)
         {
-            sum += DeltaMaths.Atan2(_values[i], _atanDenominators[i]);
+            sum += Maths.Atan2(_values[i], _atanDenominators[i]);
         }
 
         return sum;

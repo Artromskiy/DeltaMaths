@@ -27,7 +27,7 @@ internal static class MathConformanceTests
         ConformanceAssert.Equal(new float3(0f, 0.5f, 1f), float3.Saturate(new float3(-2f, 0.5f, 3f)), "float3.Saturate");
         ConformanceAssert.Equal(new float3(0.25f, 0.75f, 0f), float3.Fract(new float3(1.25f, -1.25f, 2f)), "float3.Fract");
         ConformanceAssert.Equal(new float3(0f, 1f, 1f), float3.Step(new float3(1f, 1f, 1f), new float3(0f, 1f, 2f)), "float3.Step");
-        ConformanceAssert.Near(MathF.PI, DeltaMaths.Radians(180f), 0.00001f, "Radians");
+        ConformanceAssert.Near(MathF.PI, Maths.Radians(180f), 0.00001f, "Radians");
     }
 
     private static void MatrixSemantics()
@@ -45,7 +45,7 @@ internal static class MathConformanceTests
 
     private static void QuaternionSemantics()
     {
-        var rotation = quaternion.CreateFromAxisAngle(new float3(0f, 1f, 0f), DeltaMaths.Radians(90f));
+        var rotation = quaternion.CreateFromAxisAngle(new float3(0f, 1f, 0f), Maths.Radians(90f));
         var rotated = rotation * new float3(1f, 0f, 0f);
 
         ConformanceAssert.Near(new float3(0f, 0f, 1f), rotated, 0.0002f, "quaternion rotation");

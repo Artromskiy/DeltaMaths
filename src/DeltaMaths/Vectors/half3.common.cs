@@ -11,52 +11,52 @@ namespace Delta
 
         public static half3 Min(half3 a, half3 b)
         {
-            return new(DeltaMaths.Min(a.x, b.x), DeltaMaths.Min(a.y, b.y), DeltaMaths.Min(a.z, b.z));
+            return new(Maths.Min(a.x, b.x), Maths.Min(a.y, b.y), Maths.Min(a.z, b.z));
         }
 
         public static half3 Min(half3 a, half b)
         {
-            return new(DeltaMaths.Min(a.x, b), DeltaMaths.Min(a.y, b), DeltaMaths.Min(a.z, b));
+            return new(Maths.Min(a.x, b), Maths.Min(a.y, b), Maths.Min(a.z, b));
         }
 
         public static half3 Min(half a, half3 b)
         {
-            return new(DeltaMaths.Min(a, b.x), DeltaMaths.Min(a, b.y), DeltaMaths.Min(a, b.z));
+            return new(Maths.Min(a, b.x), Maths.Min(a, b.y), Maths.Min(a, b.z));
         }
 
         public static half3 Max(half3 a, half3 b)
         {
-            return new(DeltaMaths.Max(a.x, b.x), DeltaMaths.Max(a.y, b.y), DeltaMaths.Max(a.z, b.z));
+            return new(Maths.Max(a.x, b.x), Maths.Max(a.y, b.y), Maths.Max(a.z, b.z));
         }
 
         public static half3 Max(half3 a, half b)
         {
-            return new(DeltaMaths.Max(a.x, b), DeltaMaths.Max(a.y, b), DeltaMaths.Max(a.z, b));
+            return new(Maths.Max(a.x, b), Maths.Max(a.y, b), Maths.Max(a.z, b));
         }
 
         public static half3 Max(half a, half3 b)
         {
-            return new(DeltaMaths.Max(a, b.x), DeltaMaths.Max(a, b.y), DeltaMaths.Max(a, b.z));
+            return new(Maths.Max(a, b.x), Maths.Max(a, b.y), Maths.Max(a, b.z));
         }
 
         public static half3 Clamp(half3 value, half min, half max)
         {
-            return new(DeltaMaths.Clamp(value.x, min, max), DeltaMaths.Clamp(value.y, min, max), DeltaMaths.Clamp(value.z, min, max));
+            return new(Maths.Clamp(value.x, min, max), Maths.Clamp(value.y, min, max), Maths.Clamp(value.z, min, max));
         }
 
         public static half3 Clamp(half3 value, half3 min, half3 max)
         {
-            return new(DeltaMaths.Clamp(value.x, min.x, max.x), DeltaMaths.Clamp(value.y, min.y, max.y), DeltaMaths.Clamp(value.z, min.z, max.z));
+            return new(Maths.Clamp(value.x, min.x, max.x), Maths.Clamp(value.y, min.y, max.y), Maths.Clamp(value.z, min.z, max.z));
         }
 
         public static half3 Abs(half3 value)
         {
-            return new(DeltaMaths.Abs(value.x), DeltaMaths.Abs(value.y), DeltaMaths.Abs(value.z));
+            return new(Maths.Abs(value.x), Maths.Abs(value.y), Maths.Abs(value.z));
         }
 
         public static half3 Sign(half3 value)
         {
-            return new(DeltaMaths.Sign(value.x), DeltaMaths.Sign(value.y), DeltaMaths.Sign(value.z));
+            return new(Maths.Sign(value.x), Maths.Sign(value.y), Maths.Sign(value.z));
         }
 
         public static half Sum(half3 value)
@@ -66,130 +66,130 @@ namespace Delta
 
         public static half3 Lerp(half3 a, half3 b, half t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t), DeltaMaths.Lerp(a.y, b.y, t), DeltaMaths.Lerp(a.z, b.z, t));
+            return new(Maths.Lerp(a.x, b.x, t), Maths.Lerp(a.y, b.y, t), Maths.Lerp(a.z, b.z, t));
         }
 
         public static half3 Lerp(half3 a, half3 b, half3 t)
         {
-            return new(DeltaMaths.Lerp(a.x, b.x, t.x), DeltaMaths.Lerp(a.y, b.y, t.y), DeltaMaths.Lerp(a.z, b.z, t.z));
+            return new(Maths.Lerp(a.x, b.x, t.x), Maths.Lerp(a.y, b.y, t.y), Maths.Lerp(a.z, b.z, t.z));
         }
 
         public static half3 InvLerp(half3 edge0, half3 edge1, half3 value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value.x), DeltaMaths.InvLerp(edge0.y, edge1.y, value.y), DeltaMaths.InvLerp(edge0.z, edge1.z, value.z));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value.x), Maths.InvLerp(edge0.y, edge1.y, value.y), Maths.InvLerp(edge0.z, edge1.z, value.z));
         }
 
         public static half3 InvLerp(half3 edge0, half3 edge1, half value)
         {
-            return new(DeltaMaths.InvLerp(edge0.x, edge1.x, value), DeltaMaths.InvLerp(edge0.y, edge1.y, value), DeltaMaths.InvLerp(edge0.z, edge1.z, value));
+            return new(Maths.InvLerp(edge0.x, edge1.x, value), Maths.InvLerp(edge0.y, edge1.y, value), Maths.InvLerp(edge0.z, edge1.z, value));
         }
 
         public static half3 Smoothstep(half3 edge0, half3 edge1, half3 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0.x, edge1.x, value.x), DeltaMaths.Smoothstep(edge0.y, edge1.y, value.y), DeltaMaths.Smoothstep(edge0.z, edge1.z, value.z));
+            return new(Maths.Smoothstep(edge0.x, edge1.x, value.x), Maths.Smoothstep(edge0.y, edge1.y, value.y), Maths.Smoothstep(edge0.z, edge1.z, value.z));
         }
 
         public static half3 Smoothstep(half edge0, half edge1, half3 value)
         {
-            return new(DeltaMaths.Smoothstep(edge0, edge1, value.x), DeltaMaths.Smoothstep(edge0, edge1, value.y), DeltaMaths.Smoothstep(edge0, edge1, value.z));
+            return new(Maths.Smoothstep(edge0, edge1, value.x), Maths.Smoothstep(edge0, edge1, value.y), Maths.Smoothstep(edge0, edge1, value.z));
         }
 
         public static half3 Step(half3 edge, half3 value)
         {
-            return new(DeltaMaths.Step(edge.x, value.x), DeltaMaths.Step(edge.y, value.y), DeltaMaths.Step(edge.z, value.z));
+            return new(Maths.Step(edge.x, value.x), Maths.Step(edge.y, value.y), Maths.Step(edge.z, value.z));
         }
 
         public static half3 Step(half edge, half3 value)
         {
-            return new(DeltaMaths.Step(edge, value.x), DeltaMaths.Step(edge, value.y), DeltaMaths.Step(edge, value.z));
+            return new(Maths.Step(edge, value.x), Maths.Step(edge, value.y), Maths.Step(edge, value.z));
         }
 
         public static half3 Saturate(half3 value)
         {
-            return new(DeltaMaths.Saturate(value.x), DeltaMaths.Saturate(value.y), DeltaMaths.Saturate(value.z));
+            return new(Maths.Saturate(value.x), Maths.Saturate(value.y), Maths.Saturate(value.z));
         }
 
         public static half3 Fma(half3 a, half3 b, half3 c)
         {
-            return new(DeltaMaths.Fma(a.x, b.x, c.x), DeltaMaths.Fma(a.y, b.y, c.y), DeltaMaths.Fma(a.z, b.z, c.z));
+            return new(Maths.Fma(a.x, b.x, c.x), Maths.Fma(a.y, b.y, c.y), Maths.Fma(a.z, b.z, c.z));
         }
 
         public static half3 Remap(half3 value, half3 sourceFrom, half3 sourceTo, half3 targetFrom, half3 targetTo)
         {
-            return new(DeltaMaths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), DeltaMaths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y), DeltaMaths.Remap(value.z, sourceFrom.z, sourceTo.z, targetFrom.z, targetTo.z));
+            return new(Maths.Remap(value.x, sourceFrom.x, sourceTo.x, targetFrom.x, targetTo.x), Maths.Remap(value.y, sourceFrom.y, sourceTo.y, targetFrom.y, targetTo.y), Maths.Remap(value.z, sourceFrom.z, sourceTo.z, targetFrom.z, targetTo.z));
         }
 
         public static half3 Mod(half3 x, half3 y)
         {
-            return new(DeltaMaths.Mod(x.x, y.x), DeltaMaths.Mod(x.y, y.y), DeltaMaths.Mod(x.z, y.z));
+            return new(Maths.Mod(x.x, y.x), Maths.Mod(x.y, y.y), Maths.Mod(x.z, y.z));
         }
 
         public static half3 Mod(half3 x, half y)
         {
-            return new(DeltaMaths.Mod(x.x, y), DeltaMaths.Mod(x.y, y), DeltaMaths.Mod(x.z, y));
+            return new(Maths.Mod(x.x, y), Maths.Mod(x.y, y), Maths.Mod(x.z, y));
         }
 
         public static half3 Modf(half3 value, out half3 integerPart)
         {
-            var fractionalx = DeltaMaths.Modf(value.x, out var integerx);
-            var fractionaly = DeltaMaths.Modf(value.y, out var integery);
-            var fractionalz = DeltaMaths.Modf(value.z, out var integerz);
+            var fractionalx = Maths.Modf(value.x, out var integerx);
+            var fractionaly = Maths.Modf(value.y, out var integery);
+            var fractionalz = Maths.Modf(value.z, out var integerz);
             integerPart = new(integerx, integery, integerz);
             return new(fractionalx, fractionaly, fractionalz);
         }
 
         public static half3 Frexp(half3 value, out int3 exponent)
         {
-            var mantissax = DeltaMaths.Frexp(value.x, out var exponentx);
-            var mantissay = DeltaMaths.Frexp(value.y, out var exponenty);
-            var mantissaz = DeltaMaths.Frexp(value.z, out var exponentz);
+            var mantissax = Maths.Frexp(value.x, out var exponentx);
+            var mantissay = Maths.Frexp(value.y, out var exponenty);
+            var mantissaz = Maths.Frexp(value.z, out var exponentz);
             exponent = new(exponentx, exponenty, exponentz);
             return new(mantissax, mantissay, mantissaz);
         }
 
         public static half3 Ldexp(half3 value, int3 exponent)
         {
-            return new(DeltaMaths.Ldexp(value.x, exponent.x), DeltaMaths.Ldexp(value.y, exponent.y), DeltaMaths.Ldexp(value.z, exponent.z));
+            return new(Maths.Ldexp(value.x, exponent.x), Maths.Ldexp(value.y, exponent.y), Maths.Ldexp(value.z, exponent.z));
         }
 
         public static half3 Floor(half3 value)
         {
-            return new(DeltaMaths.Floor(value.x), DeltaMaths.Floor(value.y), DeltaMaths.Floor(value.z));
+            return new(Maths.Floor(value.x), Maths.Floor(value.y), Maths.Floor(value.z));
         }
 
         public static half3 Ceil(half3 value)
         {
-            return new(DeltaMaths.Ceil(value.x), DeltaMaths.Ceil(value.y), DeltaMaths.Ceil(value.z));
+            return new(Maths.Ceil(value.x), Maths.Ceil(value.y), Maths.Ceil(value.z));
         }
 
         public static half3 Round(half3 value)
         {
-            return new(DeltaMaths.Round(value.x), DeltaMaths.Round(value.y), DeltaMaths.Round(value.z));
+            return new(Maths.Round(value.x), Maths.Round(value.y), Maths.Round(value.z));
         }
 
         public static half3 RoundEven(half3 value)
         {
-            return new(DeltaMaths.RoundEven(value.x), DeltaMaths.RoundEven(value.y), DeltaMaths.RoundEven(value.z));
+            return new(Maths.RoundEven(value.x), Maths.RoundEven(value.y), Maths.RoundEven(value.z));
         }
 
         public static half3 Truncate(half3 value)
         {
-            return new(DeltaMaths.Truncate(value.x), DeltaMaths.Truncate(value.y), DeltaMaths.Truncate(value.z));
+            return new(Maths.Truncate(value.x), Maths.Truncate(value.y), Maths.Truncate(value.z));
         }
 
         public static half3 Fract(half3 value)
         {
-            return new(DeltaMaths.Fract(value.x), DeltaMaths.Fract(value.y), DeltaMaths.Fract(value.z));
+            return new(Maths.Fract(value.x), Maths.Fract(value.y), Maths.Fract(value.z));
         }
 
         public static half3 Radians(half3 value)
         {
-            return new(DeltaMaths.Radians(value.x), DeltaMaths.Radians(value.y), DeltaMaths.Radians(value.z));
+            return new(Maths.Radians(value.x), Maths.Radians(value.y), Maths.Radians(value.z));
         }
 
         public static half3 Degrees(half3 value)
         {
-            return new(DeltaMaths.Degrees(value.x), DeltaMaths.Degrees(value.y), DeltaMaths.Degrees(value.z));
+            return new(Maths.Degrees(value.x), Maths.Degrees(value.y), Maths.Degrees(value.z));
         }
     }
 }

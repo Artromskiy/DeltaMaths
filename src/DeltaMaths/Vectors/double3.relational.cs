@@ -116,17 +116,17 @@ namespace Delta
 
         public static bool3 IsNaN(double3 value)
         {
-            return new(DeltaMaths.IsNaN(value.x), DeltaMaths.IsNaN(value.y), DeltaMaths.IsNaN(value.z));
+            return new(Maths.IsNaN(value.x), Maths.IsNaN(value.y), Maths.IsNaN(value.z));
         }
 
         public static bool3 IsInfinity(double3 value)
         {
-            return new(DeltaMaths.IsInfinity(value.x), DeltaMaths.IsInfinity(value.y), DeltaMaths.IsInfinity(value.z));
+            return new(Maths.IsInfinity(value.x), Maths.IsInfinity(value.y), Maths.IsInfinity(value.z));
         }
 
         public static bool3 IsFinite(double3 value)
         {
-            return new(DeltaMaths.IsFinite(value.x), DeltaMaths.IsFinite(value.y), DeltaMaths.IsFinite(value.z));
+            return new(Maths.IsFinite(value.x), Maths.IsFinite(value.y), Maths.IsFinite(value.z));
         }
     }
 }

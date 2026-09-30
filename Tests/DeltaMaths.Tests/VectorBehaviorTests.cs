@@ -85,37 +85,37 @@ namespace Delta.Tests
 
         public static void IntegerShaderOperations()
         {
-            var sum = DeltaMaths.UaddCarry(uint.MaxValue, 1u, out var carry);
+            var sum = Maths.UaddCarry(uint.MaxValue, 1u, out var carry);
             AssertEx.Equal(0u, sum);
             AssertEx.Equal(1u, carry);
             AssertEx.Equal(0u, maths.uaddCarry(uint.MaxValue, 1u, out carry));
             AssertEx.Equal(1u, carry);
 
-            var difference = DeltaMaths.UsubBorrow(0u, 1u, out var borrow);
+            var difference = Maths.UsubBorrow(0u, 1u, out var borrow);
             AssertEx.Equal(uint.MaxValue, difference);
             AssertEx.Equal(1u, borrow);
 
-            DeltaMaths.UmulExtended(uint.MaxValue, 2u, out var unsignedMsb, out var unsignedLsb);
+            Maths.UmulExtended(uint.MaxValue, 2u, out var unsignedMsb, out var unsignedLsb);
             AssertEx.Equal(1u, unsignedMsb);
             AssertEx.Equal(0xfffffffeu, unsignedLsb);
-            DeltaMaths.ImulExtended(-2, 3, out var signedMsb, out var signedLsb);
+            Maths.ImulExtended(-2, 3, out var signedMsb, out var signedLsb);
             AssertEx.Equal(-1, signedMsb);
             AssertEx.Equal(-6, signedLsb);
 
-            AssertEx.Equal(32, DeltaMaths.BitCount(uint.MaxValue));
-            AssertEx.Equal(4, DeltaMaths.BitCount(0x0f0u));
-            AssertEx.Equal(4, DeltaMaths.FindLSB(0x10u));
-            AssertEx.Equal(-1, DeltaMaths.FindLSB(0u));
-            AssertEx.Equal(4, DeltaMaths.FindMSB(0x10u));
-            AssertEx.Equal(0, DeltaMaths.FindMSB(-2));
-            AssertEx.Equal(-1, DeltaMaths.FindMSB(-1));
-            AssertEx.Equal(0xb0000000u, DeltaMaths.BitfieldReverse(0x0du));
+            AssertEx.Equal(32, Maths.BitCount(uint.MaxValue));
+            AssertEx.Equal(4, Maths.BitCount(0x0f0u));
+            AssertEx.Equal(4, Maths.FindLSB(0x10u));
+            AssertEx.Equal(-1, Maths.FindLSB(0u));
+            AssertEx.Equal(4, Maths.FindMSB(0x10u));
+            AssertEx.Equal(0, Maths.FindMSB(-2));
+            AssertEx.Equal(-1, Maths.FindMSB(-1));
+            AssertEx.Equal(0xb0000000u, Maths.BitfieldReverse(0x0du));
 
-            AssertEx.Equal(0x0fu, DeltaMaths.BitfieldExtract(0xf0u, 4, 4));
-            AssertEx.Equal(-4, DeltaMaths.BitfieldExtract(-8, 1, 3));
-            AssertEx.Equal(0xffff0050u, DeltaMaths.BitfieldInsert(0xffff0000u, 5u, 4, 4));
-            AssertEx.Equal(0u, DeltaMaths.BitfieldExtract(uint.MaxValue, -1, 4));
-            AssertEx.Equal(uint.MaxValue, DeltaMaths.BitfieldInsert(uint.MaxValue, 0u, 32, 1));
+            AssertEx.Equal(0x0fu, Maths.BitfieldExtract(0xf0u, 4, 4));
+            AssertEx.Equal(-4, Maths.BitfieldExtract(-8, 1, 3));
+            AssertEx.Equal(0xffff0050u, Maths.BitfieldInsert(0xffff0000u, 5u, 4, 4));
+            AssertEx.Equal(0u, Maths.BitfieldExtract(uint.MaxValue, -1, 4));
+            AssertEx.Equal(uint.MaxValue, Maths.BitfieldInsert(uint.MaxValue, 0u, 32, 1));
 
             var vectorSum = uint3.UaddCarry(new uint3(uint.MaxValue, 2u, 3u), new uint3(1u, 4u, 5u), out var vectorCarry);
             AssertEx.Equal(new uint3(0u, 6u, 8u), vectorSum);
@@ -128,7 +128,7 @@ namespace Delta.Tests
 
         public static void FloatingPointShaderOperations()
         {
-            var fractional = DeltaMaths.Modf(-3.75f, out var integerPart);
+            var fractional = Maths.Modf(-3.75f, out var integerPart);
             AssertEx.Equal(-0.75f, fractional);
             AssertEx.Equal(-3f, integerPart);
 
@@ -139,18 +139,18 @@ namespace Delta.Tests
                 new float3(-3.75f, 2.5f, -0.25f), out var facadeIntegerPart));
             AssertEx.Equal(vectorIntegerPart, facadeIntegerPart);
 
-            var mantissa = DeltaMaths.Frexp(6.5f, out var exponent);
+            var mantissa = Maths.Frexp(6.5f, out var exponent);
             AssertEx.Equal(0.8125f, mantissa);
             AssertEx.Equal(3, exponent);
-            AssertEx.Equal(6.5f, DeltaMaths.Ldexp(mantissa, exponent));
-            var tinyMantissa = DeltaMaths.Frexp(float.Epsilon, out var tinyExponent);
+            AssertEx.Equal(6.5f, Maths.Ldexp(mantissa, exponent));
+            var tinyMantissa = Maths.Frexp(float.Epsilon, out var tinyExponent);
             AssertEx.Equal(0.5f, tinyMantissa);
             AssertEx.Equal(-148, tinyExponent);
 
             var bits = new float3(
-                DeltaMaths.IntBitsToFloat(0x3f800000),
-                DeltaMaths.IntBitsToFloat(unchecked((int)0x80000000u)),
-                DeltaMaths.IntBitsToFloat(0x7fc12345));
+                Maths.IntBitsToFloat(0x3f800000),
+                Maths.IntBitsToFloat(unchecked((int)0x80000000u)),
+                Maths.IntBitsToFloat(0x7fc12345));
             AssertEx.Equal(new int3(0x3f800000, unchecked((int)0x80000000u), 0x7fc12345), float3.FloatBitsToInt(bits));
             AssertEx.Equal(new uint3(0x3f800000u, 0x80000000u, 0x7fc12345u), maths.floatBitsToUint(bits));
             AssertEx.Equal(bits, float3.UintBitsToFloat(float3.FloatBitsToUint(bits)));
@@ -207,8 +207,8 @@ namespace Delta.Tests
                     new half(value).raw);
             }
 
-            AssertEx.Equal(half.One, DeltaMaths.Abs(new half(-1f)));
-            AssertEx.Equal(new half(0.5f), DeltaMaths.Lerp(half.Zero, half.One, new half(0.5f)));
+            AssertEx.Equal(half.One, Maths.Abs(new half(-1f)));
+            AssertEx.Equal(new half(0.5f), Maths.Lerp(half.Zero, half.One, new half(0.5f)));
             AssertEx.Equal(new half(0.25f), maths.fract(new half(1.25f)));
             AssertEx.Equal(new half(0.5f), maths.inverseSqrt(new half(4f)));
             AssertEx.Equal(new half(2f), maths.cbrt(new half(8f)));
@@ -259,8 +259,8 @@ namespace Delta.Tests
 
         public static void ShaderStyleFacade()
         {
-            AssertEx.Equal(DeltaMaths.Sin(0.5f), maths.sin(0.5f));
-            AssertEx.Near(0.75f, DeltaMaths.Mod(-0.25f, 1f));
+            AssertEx.Equal(Maths.Sin(0.5f), maths.sin(0.5f));
+            AssertEx.Near(0.75f, Maths.Mod(-0.25f, 1f));
             AssertEx.Near(0.75f, maths.mod(-0.25f, 1f));
             AssertEx.Equal(new float3(0.75f, 0.25f, 0.5f),
                 float3.Mod(new float3(-0.25f, 1.25f, 2.5f), 1f));
@@ -288,7 +288,7 @@ namespace Delta.Tests
             AssertEx.True(!maths.all(new bool3(true, false, true)));
         }
 
-        public static void CanonicalMathsFacade()
+        public static void MathsScalarApi()
         {
             AssertEx.Equal(3f, Maths.Abs(-3f));
             AssertEx.Equal(3.0, Maths.Abs(-3.0));
@@ -302,6 +302,9 @@ namespace Delta.Tests
             AssertEx.Near(0.5f, Maths.Sin(Maths.Radians(30f)), 0.000001f);
             AssertEx.Equal(2f, Maths.RoundEven(1.5f));
             AssertEx.Equal(0f, Maths.Smoothstep(0f, 1f, 0f));
+            AssertEx.Equal(fix.One, Maths.Abs(-fix.One));
+            AssertEx.Equal(fix.Zero, Maths.Sin(fix.Zero));
+            AssertEx.Near(1f, (float)Maths.Cos(fix.Zero), 0.001f);
         }
 
         public static void Packing()
@@ -317,9 +320,9 @@ namespace Delta.Tests
             AssertEx.Near(new float4(-1f, -32f / 127f, 32f / 127f, 1f), float4.UnpackSnorm4x8(0x7f20e081u));
 
             var doubleWords = new uint2(0x89abcdefu, 0x01234567u);
-            var packedDouble = DeltaMaths.PackDouble2x32(doubleWords);
+            var packedDouble = Maths.PackDouble2x32(doubleWords);
             AssertEx.Equal(0x0123456789abcdefL, BitConverter.DoubleToInt64Bits(packedDouble));
-            AssertEx.Equal(doubleWords, DeltaMaths.UnpackDouble2x32(packedDouble));
+            AssertEx.Equal(doubleWords, Maths.UnpackDouble2x32(packedDouble));
             AssertEx.Equal(packedDouble, maths.packDouble2x32(doubleWords));
             AssertEx.Equal(doubleWords, maths.unpackDouble2x32(packedDouble));
         }
@@ -341,11 +344,11 @@ namespace Delta.Tests
 
         public static void ScalarRegressions()
         {
-            AssertEx.Near(180.0, DeltaMaths.Degrees(Math.PI));
-            AssertEx.Near(Math.PI, DeltaMaths.Radians(180.0));
-            AssertEx.Near(2f, DeltaMaths.Log10(100f));
-            AssertEx.Equal(0f, DeltaMaths.Saturate(-1f));
-            AssertEx.Equal(1f, DeltaMaths.Step(0f, 0f));
+            AssertEx.Near(180.0, Maths.Degrees(Math.PI));
+            AssertEx.Near(Math.PI, Maths.Radians(180.0));
+            AssertEx.Near(2f, Maths.Log10(100f));
+            AssertEx.Equal(0f, Maths.Saturate(-1f));
+            AssertEx.Equal(1f, Maths.Step(0f, 0f));
         }
     }
 }
