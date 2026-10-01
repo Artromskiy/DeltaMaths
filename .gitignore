@@ -67,3 +67,4 @@ nunit-*.xml
 # Unity
 *.meta
 *.asmdef
+.DS_Store
