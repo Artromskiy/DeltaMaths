@@ -12,7 +12,7 @@
     <NoWarn>$(NoWarn);CS8981;CA1708;CA1724;EnableGenerateDocumentationFile</NoWarn>
     <AssemblyName>DeltaMaths</AssemblyName>
     <PackageId>DeltaMaths</PackageId>
-    <Version>0.0.12</Version>
+    <Version>0.0.13</Version>
     <Authors>Artromskiy</Authors>
     <Description>Portable engine-independent mathematics and GLSL-compatible types for .NET.</Description>
     <PackageTags>mathematics;vectors;matrices;quaternion;glsl;game-development</PackageTags>
@@ -26,6 +26,14 @@
     <EnableTrimAnalyzer Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net10.0'">true</EnableTrimAnalyzer>
     <EnableAotAnalyzer Condition="'$(TargetFramework)' == 'net8.0' Or '$(TargetFramework)' == 'net10.0'">true</EnableAotAnalyzer>
     <RootNamespace>Delta</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(EnableUnityCasts)' == 'true'">
+    <DefineConstants>$(DefineConstants);DELTAMATHS_UNITY</DefineConstants>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(PackUnityVariant)' == 'true'">
+    <NoWarn>$(NoWarn);NU5100</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>
@@ -43,5 +51,76 @@
     <PackageReference Include="System.Numerics.Vectors" Version="4.6.1" Condition="'$(TargetFramework)' == 'netstandard2.0'" />
     <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.1.2" />
   </ItemGroup>
+
+  <ItemGroup Condition="'$(EnableUnityCasts)' == 'true'">
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(UnityEngineCoreModulePath)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>$(UnityMathematicsAssemblyPath)</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetsForTfmSpecificContentInPackage>$(TargetsForTfmSpecificContentInPackage);PackDeltaMathsUnityContent</TargetsForTfmSpecificContentInPackage>
+  </PropertyGroup>
+
+  <Target Name="PackDeltaMathsUnityContent">
+    <PropertyGroup>
+      <PackageAssetPath>$(MSBuildProjectDirectory)/$(IntermediateOutputPath)package-assets/</PackageAssetPath>
+    </PropertyGroup>
+
+    <MakeDir Directories="$(PackageAssetPath)"
+             Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'netstandard2.1'" />
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/Package/DeltaMaths.Portable.plugin-meta"
+          DestinationFiles="$(PackageAssetPath)DeltaMaths.dll.meta"
+          Condition="'$(TargetFramework)' == 'netstandard2.0' or '$(TargetFramework)' == 'netstandard2.1'"
+          SkipUnchangedFiles="true" />
+
+    <ItemGroup>
+      <TfmSpecificPackageFile Include="$(PackageAssetPath)DeltaMaths.dll.meta"
+                              Condition="'$(TargetFramework)' == 'netstandard2.0'">
+        <PackagePath>lib/netstandard2.0/DeltaMaths.dll.meta</PackagePath>
+      </TfmSpecificPackageFile>
+      <TfmSpecificPackageFile Include="$(PackageAssetPath)DeltaMaths.dll.meta"
+                              Condition="'$(TargetFramework)' == 'netstandard2.1'">
+        <PackagePath>lib/netstandard2.1/DeltaMaths.dll.meta</PackagePath>
+      </TfmSpecificPackageFile>
+    </ItemGroup>
+
+    <Error Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1' and !Exists('$(UnityEngineCoreModulePath)')"
+           Text="Set UnityEngineCoreModulePath to the Unity editor's UnityEngine.CoreModule.dll to pack Unity casts." />
+    <Error Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1' and !Exists('$(UnityMathematicsAssemblyPath)')"
+           Text="Set UnityMathematicsAssemblyPath to the Unity.Mathematics.dll used by the target project to pack Unity casts." />
+
+    <PropertyGroup Condition="'$(TargetFramework)' == 'netstandard2.1'">
+      <UnityVariantOutputPath>$(MSBuildThisFileDirectory)bin/$(Configuration)/unity/</UnityVariantOutputPath>
+      <UnityVariantIntermediatePath>$(MSBuildThisFileDirectory)obj/unity/$(Configuration)/netstandard2.1/</UnityVariantIntermediatePath>
+    </PropertyGroup>
+
+    <MSBuild Projects="$(MSBuildProjectFullPath)"
+             Targets="Build"
+             Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1'"
+             Properties="Configuration=$(Configuration);TargetFramework=netstandard2.1;EnableUnityCasts=true;UnityEngineCoreModulePath=$(UnityEngineCoreModulePath);UnityMathematicsAssemblyPath=$(UnityMathematicsAssemblyPath);OutputPath=$(UnityVariantOutputPath);IntermediateOutputPath=$(UnityVariantIntermediatePath);AppendTargetFrameworkToOutputPath=false" />
+
+    <ItemGroup Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1'">
+      <TfmSpecificPackageFile Include="$(UnityVariantOutputPath)DeltaMaths.dll">
+        <PackagePath>unity/DeltaMaths.dll</PackagePath>
+      </TfmSpecificPackageFile>
+    </ItemGroup>
+
+    <Copy SourceFiles="$(MSBuildProjectDirectory)/Package/DeltaMaths.Unity.plugin-meta"
+          DestinationFiles="$(PackageAssetPath)Unity.DeltaMaths.dll.meta"
+          Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1'"
+          SkipUnchangedFiles="true" />
+
+    <ItemGroup Condition="'$(PackUnityVariant)' == 'true' and '$(TargetFramework)' == 'netstandard2.1'">
+      <TfmSpecificPackageFile Include="$(PackageAssetPath)Unity.DeltaMaths.dll.meta">
+        <PackagePath>unity/DeltaMaths.dll.meta</PackagePath>
+      </TfmSpecificPackageFile>
+    </ItemGroup>
+  </Target>
 
 </Project>

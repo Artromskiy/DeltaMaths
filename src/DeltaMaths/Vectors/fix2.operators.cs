@@ -208,5 +208,33 @@ namespace Delta
         {
             return new double2((double)value.x, (double)value.y);
         }
+        #if DELTAMATHS_UNITY
+
+        public static explicit operator fix2(global::UnityEngine.Vector2 value)
+        {
+            return new fix2((fix)value.x, (fix)value.y);
+        }
+        #endif
+        #if DELTAMATHS_UNITY
+
+        public static explicit operator global::UnityEngine.Vector2(fix2 value)
+        {
+            return new global::UnityEngine.Vector2((float)value.x, (float)value.y);
+        }
+        #endif
+        #if DELTAMATHS_UNITY
+
+        public static explicit operator fix2(global::Unity.Mathematics.float2 value)
+        {
+            return new fix2((fix)value.x, (fix)value.y);
+        }
+        #endif
+        #if DELTAMATHS_UNITY
+
+        public static explicit operator global::Unity.Mathematics.float2(fix2 value)
+        {
+            return new global::Unity.Mathematics.float2((float)value.x, (float)value.y);
+        }
+        #endif
     }
 }

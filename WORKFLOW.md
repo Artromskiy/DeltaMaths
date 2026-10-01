@@ -157,6 +157,24 @@ Furnace root as documented in
 [`docs/NUGET_WORKFLOW.md`](../docs/NUGET_WORKFLOW.md). `DeltaMathsGen` is an
 internal generator executable and is not a publishable package.
 
+To include Unity vector casts in the same DeltaMaths NuGet, pack its additional
+`netstandard2.1` Unity assembly with references from the target Unity editor and
+`Unity.Mathematics` package. The package keeps the portable assembly for normal
+.NET consumers; Unity's plugin define constraints select the Unity assembly
+when `DELTAMATHS_UNITY` is enabled. The Unity editor and Mathematics DLLs are
+compile-time references and are not copied into the package. For workspace
+`dev`/`dev-build`, expose these MSBuild properties as environment variables:
+
+```bash
+PackUnityVariant=true \
+UnityEngineCoreModulePath="/path/to/UnityEngine.CoreModule.dll" \
+UnityMathematicsAssemblyPath="/path/to/Unity.Mathematics.dll" \
+./eng/nuget-workspace.sh dev-build
+```
+
+For a direct package build, pass the same values as `/p:` properties to
+`dotnet pack`. The Unity variant targets .NET Standard 2.1.
+
 `DeltaMathsGen` is intentionally not a publishable NuGet package. It is a
 `net8.0` executable used to regenerate DeltaMaths sources and the shader
 contract from its sibling checkout. Build and invoke it using the generation
