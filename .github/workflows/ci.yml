@@ -49,5 +49,5 @@ jobs:
         run: |
           mapfile -t projects < <(find . -type f -name '*.Benchmarks.csproj' | sort)
           for project in "${projects[@]}"; do
-            dotnet run --project "$project" -c Release -- --list flat --filter '*'
+            dotnet run --project "$project" -c Release --framework net8.0 -- --list flat --filter '*'
           done
