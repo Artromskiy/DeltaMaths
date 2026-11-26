@@ -67,4 +67,6 @@ nunit-*.xml
 # Unity
 *.meta
 *.asmdef
+!/src/DeltaMaths.Unity/**/*.meta
+!/src/DeltaMaths.Unity/Editor/*.asmdef
 .DS_Store

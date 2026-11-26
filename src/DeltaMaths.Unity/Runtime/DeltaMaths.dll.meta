@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 42b7a24165e24a84ab94555d25b3b17f
+PluginImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  platformData:
+  - first:
+      Any:
+    second:
+      enabled: 1
+      settings: {}
+  - first:
+      Editor: Editor
+    second:
+      enabled: 1
+      settings:
+        DefaultValueInitialized: true
+  isExplicitlyReferenced: 0
+  validateReferences: 1

@@ -1,0 +1,35 @@
+{
+  "name": "com.artromskiy.deltamaths",
+  "version": "0.0.15",
+  "displayName": "DeltaMaths",
+  "description": "DeltaMaths vectors, matrices and fixed-point maths with Unity casts and Inspector support.",
+  "unity": "6000.3",
+  "dependencies": {
+    "com.unity.mathematics": "1.3.3",
+    "com.unity.modules.uielements": "1.0.0"
+  },
+  "author": {
+    "name": "Artromskiy"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Artromskiy/DeltaMaths.git",
+    "directory": "src/DeltaMaths.Unity"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "Runtime/",
+    "Runtime.meta",
+    "Editor/",
+    "Editor.meta",
+    "CHANGELOG.md",
+    "CHANGELOG.md.meta",
+    "LICENSE.md",
+    "LICENSE.md.meta",
+    "README.md.meta",
+    "package.json.meta"
+  ]
+}

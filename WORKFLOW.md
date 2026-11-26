@@ -175,6 +175,11 @@ UnityMathematicsAssemblyPath="/path/to/Unity.Mathematics.dll" \
 For a direct package build, pass the same values as `/p:` properties to
 `dotnet pack`. The Unity variant targets .NET Standard 2.1.
 
+The Furnace `DeltaMaths` release scope publishes `com.artromskiy.deltamaths`
+to npmjs at the matching NuGet version. It stages the Unity variant alongside
+the Inspector drawers from `src/DeltaMaths.Unity`. Provide the same two Unity
+reference paths when running the release command.
+
 `DeltaMathsGen` is intentionally not a publishable NuGet package. It is a
 `net8.0` executable used to regenerate DeltaMaths sources and the shader
 contract from its sibling checkout. Build and invoke it using the generation

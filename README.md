@@ -43,6 +43,10 @@ package.
 
 ## Packages and examples
 
+For Unity 6.3 or newer, install `com.artromskiy.deltamaths` from the Artromskiy
+scoped registry. The package includes vector casts and Inspector drawers.
+See the [Unity installation instructions](src/DeltaMaths.Unity/README.md).
+
 Install `DeltaMaths` for runtime use. The generated contract is consumed by
 shader tooling; the [DeltaMathsGen](../DeltaMathsGen/README.md) page explains
 the separate source generator.

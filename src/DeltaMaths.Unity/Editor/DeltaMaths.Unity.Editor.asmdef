@@ -1,0 +1,6 @@
+{
+  "name": "DeltaMaths.Unity.Editor",
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["DeltaMaths.dll"]
+}
